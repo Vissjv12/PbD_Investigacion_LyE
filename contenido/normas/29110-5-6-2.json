@@ -1,0 +1,103 @@
+{
+  "version_esquema": "1.0",
+  "familia": "ISO/IEC 29110",
+  "codigo": "29110-5-6-2",
+  "codigo_oficial": "ISO/IEC TR 29110-5-6-2:2014",
+  "titulo": "Systems and software engineering — Lifecycle profiles for Very Small Entities (VSEs) — Part 5-6-2: Systems engineering — Management and engineering guide: Generic profile group: Basic profile",
+  "titulo_resumido": "Ingeniería de sistemas: Básico",
+  "grupo": "Guías",
+  "tipo_documento": "TR",
+  "edicion": "2014",
+  "proposito": "Orientar la aplicación del perfil Básico en una VSE (ISO/IEC, 2014).",
+  "introduccion": "La Parte 5-6-2 organiza la gestión y realización de sistemas no críticos en una VSE. Vincula necesidades del adquirente, requisitos del proyecto y productos entregables; complementa el desarrollo con seguimiento y acciones correctivas (ISO/IEC, 2014).",
+  "audiencia": [
+    "VSE",
+    "Gestores",
+    "Responsables técnicos"
+  ],
+  "perfiles_relacionados": [
+    "Básico"
+  ],
+  "contenido_principal": [
+    "Gestión del proyecto.",
+    "requisitos del adquirente.",
+    "definición y realización."
+  ],
+  "normas_vinculadas": [
+    {
+      "codigo": "29110-4-6",
+      "relacion": "perfil de ingeniería de sistemas"
+    },
+    {
+      "codigo": "29110-5-1-2",
+      "relacion": "referencia de software"
+    }
+  ],
+  "enlace_oficial": "https://www.iso.org/standard/63371.html",
+  "tipo_acceso": "gratuito",
+  "verificacion_enlace": {
+    "fecha": "2026-12-07",
+    "verificado_por": "Ricardo (consulta asistida del catálogo)"
+  },
+  "fuentes": [
+    {
+      "referencia_apa": "ISO/IEC. (2014). ISO/IEC TR 29110-5-6-2:2014. Ingeniería de sistemas: Básico [Informe técnico]. International Organization for Standardization. https://www.iso.org/standard/63371.html",
+      "url": "https://www.iso.org/standard/63371.html"
+    }
+  ],
+  "tipo_lista": "tareas",
+  "nota_lista": "Propongo comprobaciones académicas a partir del alcance público. Son tareas de revisión, no transcripción ni numeración normativa. Los códigos son locales y deben contrastarse con el texto autorizado durante revisión cruzada; esta lista no acredita cobertura exhaustiva de tareas.",
+  "apartados": [
+    {
+      "codigo": "PM",
+      "nombre": "Gestión",
+      "orden": 1,
+      "items": [
+        {
+          "codigo": "R-5-6-2-1",
+          "enunciado": "Se acuerdan requisitos y entregables",
+          "producto_esperado": "Acuerdo técnico",
+          "rol_responsable": "GP, CL"
+        },
+        {
+          "codigo": "R-5-6-2-2",
+          "enunciado": "Se mantienen tareas y recursos",
+          "producto_esperado": "Plan actualizado",
+          "rol_responsable": "GP"
+        },
+        {
+          "codigo": "R-5-6-2-3",
+          "enunciado": "Se registran desviaciones y acciones",
+          "producto_esperado": "Acciones correctivas",
+          "rol_responsable": "GP"
+        }
+      ]
+    },
+    {
+      "codigo": "SR",
+      "nombre": "Ingeniería y adquisición",
+      "orden": 2,
+      "items": [
+        {
+          "codigo": "R-5-6-2-4",
+          "enunciado": "Se relacionan necesidades y requisitos",
+          "producto_esperado": "Matriz de requisitos",
+          "rol_responsable": "AN"
+        },
+        {
+          "codigo": "R-5-6-2-5",
+          "enunciado": "Se revisa la definición del sistema",
+          "producto_esperado": "Descripción revisada",
+          "rol_responsable": "LT"
+        },
+        {
+          "codigo": "R-5-6-2-6",
+          "enunciado": "Se comprueba la entrega acordada",
+          "producto_esperado": "Registro de aceptación",
+          "rol_responsable": "CL"
+        }
+      ]
+    }
+  ],
+  "autor": "Ricardo"
+}

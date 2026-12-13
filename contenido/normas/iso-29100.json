@@ -1,0 +1,136 @@
+{
+  "version_esquema": "2.0",
+  "familia": "PbD-ReqGuide AA/PC",
+  "codigo": "iso-29100",
+  "codigo_oficial": "ISO/IEC 29100:2024",
+  "titulo": "Information technology — Security techniques — Privacy framework",
+  "titulo_resumido": "Marco de privacidad ISO/IEC 29100",
+  "grupo": "Marcos técnicos",
+  "tipo_documento": "IS",
+  "edicion": "2024",
+  "causas_relacionadas": ["C1", "C2", "C3"],
+  "aplicabilidad_aapc": ["AA", "PC", "Mixto"],
+  "proposito": "Proporcionar terminología común, actores, principios de privacidad y salvaguardas técnicas de referencia para especificar requisitos de protección de datos personales (PII) en sistemas TIC, incluyendo aplicaciones AA/PC.",
+  "introduccion": "ISO/IEC 29100:2024 establece un marco de privacidad de alto nivel para sistemas de tecnologías de la información que procesan información personalmente identificable (PII). Define una taxonomía compartida entre actores (titular, responsable, encargado y terceros) y once principios de privacidad que sirven como vocabulario común para cerrar la brecha comunicativa entre juristas e ingenieros (C2 y C3).\n\nEn el contexto de PbD-ReqGuide AA/PC, este marco fundamenta los requisitos de minimización, limitación de finalidad, transparencia, retención acotada y salvaguardas técnicas desde el diseño (PBD-01, PBD-03 y PBD-04).",
+  "audiencia": [
+    "Ingenieros de requisitos y diseñadores de sistemas",
+    "Responsables y encargados del tratamiento de PII",
+    "Auditores y evaluadores de privacidad"
+  ],
+  "perfiles_relacionados": ["Age Assurance (AA)", "Parental Control (PC)", "Sistema Mixto AA/PC"],
+  "contenido_principal": [
+    "Terminología común de privacidad y actores (PII principal, controller, processor).",
+    "Once principios de privacidad: consentimiento, legitimidad, limitación de recopilación y minimización.",
+    "Limitación de uso, retención y divulgación, precisión, apertura y rendición de cuentas.",
+    "Controles y salvaguardas técnicas orientadas al diseño del sistema."
+  ],
+  "glosario": [
+    {
+      "termino": "PII (Personally Identifiable Information)",
+      "definicion_tecnica": "Cualquier atributo, identificador de dispositivo, biometría o traza que permita identificar directa o indirectamente a un usuario menor.",
+      "definicion_legal": "Información relativa a una persona física identificada o identificable sujeta a garantías de protección de datos."
+    },
+    {
+      "termino": "PII Controller / Processor",
+      "definicion_tecnica": "Organización que opera la app AA/PC (controller) frente a proveedores de nube o SDKs externos (processors).",
+      "definicion_legal": "Responsable del tratamiento que determina fines y medios frente al encargado que trata datos por cuenta de aquel."
+    }
+  ],
+  "normas_vinculadas": [
+    {
+      "codigo": "pbd-aapc-base",
+      "relacion": "operacionaliza los principios de ISO/IEC 29100 en los criterios PBD-01..PBD-07"
+    },
+    {
+      "codigo": "gdpr-menores",
+      "relacion": "complementa los principios técnicos con obligaciones regulatorias para menores"
+    }
+  ],
+  "enlace_oficial": "https://www.iso.org/standard/85938.html",
+  "tipo_acceso": "gratuito",
+  "verificacion_enlace": {
+    "fecha": "2026-12-12",
+    "verificado_por": "Equipo de investigación PbD-ReqGuide AA/PC"
+  },
+  "fuentes": [
+    {
+      "referencia_apa": "International Organization for Standardization & International Electrotechnical Commission. (2024). Information technology — Security techniques — Privacy framework (ISO/IEC 29100:2024). https://www.iso.org/standard/85938.html",
+      "url": "https://www.iso.org/standard/85938.html"
+    }
+  ],
+  "tipo_lista": "criterios_pbd",
+  "nota_lista": "Ítems de verificación derivados de los principios clave de ISO/IEC 29100:2024 aplicables a aplicaciones AA/PC.",
+  "apartados": [
+    {
+      "codigo": "29100-ACT",
+      "nombre": "Actores y clasificación de PII",
+      "orden": 1,
+      "criterio_pbd": "PBD-01",
+      "eje_causal": "C1",
+      "nivel_riesgo": "alto",
+      "items": [
+        {
+          "codigo": "29100-ACT.1",
+          "enunciado": "Se identificaron formalmente el titular (menor), el responsable (proveedor AA/PC), los encargados (SDKs/cloud) y el catálogo de PII procesada.",
+          "producto_esperado": "Mapa de actores PII y diccionario de datos personales.",
+          "rol_responsable": "AR, DPO",
+          "criterio_pbd": "PBD-01",
+          "eje_causal": "C1",
+          "fuente_regulatoria": "ISO/IEC 29100:2024 §4",
+          "tipo_evidencia_esperada": "inventario_datos"
+        },
+        {
+          "codigo": "29100-ACT.2",
+          "enunciado": "Se distinguió la PII sensible de menores (biometría, ubicación continua, hábitos) aplicando restricciones reforzadas de acceso y minimización.",
+          "producto_esperado": "Clasificación de sensibilidad de datos y matriz de control de acceso.",
+          "rol_responsable": "AS, DPO",
+          "criterio_pbd": "PBD-01",
+          "eje_causal": "C1",
+          "fuente_regulatoria": "ISO/IEC 29100:2024 §5.3",
+          "tipo_evidencia_esperada": "inventario_datos"
+        }
+      ]
+    },
+    {
+      "codigo": "29100-PRI",
+      "nombre": "Principios de minimización, retención y rendición de cuentas",
+      "orden": 2,
+      "criterio_pbd": "PBD-04",
+      "eje_causal": "C3",
+      "nivel_riesgo": "alto",
+      "items": [
+        {
+          "codigo": "29100-PRI.1",
+          "enunciado": "El diseño aplica limitación de recopilación y minimización de datos eliminando atributos no indispensables para la verificación o control parental.",
+          "producto_esperado": "Justificación de necesidad por campo y evidencia de minimización.",
+          "rol_responsable": "AR, AS",
+          "criterio_pbd": "PBD-01",
+          "eje_causal": "C1",
+          "fuente_regulatoria": "ISO/IEC 29100:2024 §5.4",
+          "tipo_evidencia_esperada": "inventario_datos"
+        },
+        {
+          "codigo": "29100-PRI.2",
+          "enunciado": "Se establecieron reglas de limitación de uso, retención y divulgación hacia terceros con responsables asignados de rendición de cuentas.",
+          "producto_esperado": "Política técnica de retención/divulgación y asignación de responsables.",
+          "rol_responsable": "DPO, GP",
+          "criterio_pbd": "PBD-04",
+          "eje_causal": "C3",
+          "fuente_regulatoria": "ISO/IEC 29100:2024 §5.5, §5.10",
+          "tipo_evidencia_esperada": "flujo_consentimiento"
+        },
+        {
+          "codigo": "29100-PRI.3",
+          "enunciado": "Existen salvaguardas de seguridad de la información (cifrado, control de acceso y auditoría) trazadas a cada flujo de PII.",
+          "producto_esperado": "Matriz de salvaguardas técnicas y evidencias de pruebas de seguridad.",
+          "rol_responsable": "SEG, QA",
+          "criterio_pbd": "PBD-07",
+          "eje_causal": "C5",
+          "fuente_regulatoria": "ISO/IEC 29100:2024 §5.9",
+          "tipo_evidencia_esperada": "matriz_trazabilidad"
+        }
+      ]
+    }
+  ],
+  "autor": "Jordy Viscaino"
+}

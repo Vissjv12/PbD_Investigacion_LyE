@@ -1,0 +1,24 @@
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+dist/
+.env
+*.db
+.coverage
+htmlcov/
+playwright-report/
+
+# Material de referencia local: PDF de normas ISO con licencia personal (no redistribuir) y trabajos de ejemplo
+docs/EJEMPLO/
+
+# Datos locales del backend: base SQLite y evidencias adjuntas (privadas, fuera de Git)
+backend/datos/
+.pytest_cache/
+
+# Variables locales de despliegue (no versionar secretos)
+.env.despliegue
+acceso-local.txt
+
+# Análisis y notas privadas del GP, fuera de la entrega
+privado/

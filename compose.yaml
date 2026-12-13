@@ -1,0 +1,22 @@
+name: iso-guia
+services:
+  app:
+    build: .
+    image: iso-guia:local
+    ports:
+      - "127.0.0.1:${ISO_GUIA_PUERTO:-8080}:8000"
+    environment:
+      JWT_SECRET: ${JWT_SECRET:?Ejecute iniciar.bat para generar la configuracion}
+      ADMIN_CORREO: ${ADMIN_CORREO:?Falta ADMIN_CORREO}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Falta ADMIN_PASSWORD}
+    volumes:
+      - datos:/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/salud', timeout=5)"]
+      interval: 5s
+      timeout: 6s
+      retries: 12
+      start_period: 30s
+volumes:
+  datos:

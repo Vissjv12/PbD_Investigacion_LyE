@@ -1,0 +1,99 @@
+{
+  "version_esquema": "1.0",
+  "familia": "ISO/IEC 29110",
+  "codigo": "29110-1-2",
+  "codigo_oficial": "ISO/IEC 29110-1-2:2024",
+  "titulo": "Systems and software engineering — Lifecycle profiles for very small entities (VSEs) — Part 1-2: Vocabulary",
+  "titulo_resumido": "Vocabulario",
+  "grupo": "Visión general",
+  "tipo_documento": "IS",
+  "edicion": "2024",
+  "proposito": "Dar a quienes usan la serie una referencia común para interpretar sus términos (ISO/IEC, 2024b).",
+  "introduccion": "La Parte 1-2 reúne el vocabulario compartido de la familia. Sirve para acordar el significado de los términos que aparecen en perfiles, guías y evaluaciones y para que el equipo y sus interlocutores los interpreten de la misma manera (ISO/IEC, 2024b).\n\nContar con definiciones comunes reduce ambigüedades al redactar requisitos, planes y listas de verificación en proyectos de entidades muy pequeñas (ISO/IEC, 2024b).",
+  "audiencia": [
+    "Entidades muy pequeñas y sus clientes",
+    "Evaluadores",
+    "Autores de normas, herramientas y metodologías"
+  ],
+  "perfiles_relacionados": [
+    "Entrada",
+    "Básico",
+    "Intermedio",
+    "Avanzado"
+  ],
+  "contenido_principal": [
+    "Términos comunes de la serie.",
+    "Definiciones de referencia para leer los demás documentos de la familia."
+  ],
+  "normas_vinculadas": [
+    {
+      "codigo": "29110-1-1",
+      "relacion": "visión general de la serie"
+    },
+    {
+      "codigo": "29110-2-1",
+      "relacion": "marco y taxonomía de perfiles"
+    }
+  ],
+  "enlace_oficial": "https://www.iso.org/standard/85338.html?browse=ics",
+  "tipo_acceso": "gratuito",
+  "verificacion_enlace": {
+    "fecha": "2026-12-05",
+    "verificado_por": "Codex (consulta web pública en apoyo a Julio)"
+  },
+  "fuentes": [
+    {
+      "referencia_apa": "International Organization for Standardization & International Electrotechnical Commission. (2024b). Systems and software engineering — Lifecycle profiles for very small entities (VSEs) — Part 1-2: Vocabulary (ISO/IEC 29110-1-2:2024). https://www.iso.org/standard/85338.html",
+      "url": "https://www.iso.org/standard/85338.html"
+    }
+  ],
+  "tipo_lista": "conoce_prepara",
+  "nota_lista": "Es un documento de vocabulario; por ello los ítems verifican que la organización conoce y prepara un glosario alineado con la norma. La ficha incluye cinco ítems académicos con evidencia esperada y rol sugerido (propuestas académicas para la lista de verificación).",
+  "apartados": [
+    {
+      "codigo": "GLO",
+      "nombre": "Glosario del proyecto",
+      "orden": 1,
+      "items": [
+        {
+          "codigo": "GLO.1",
+          "enunciado": "El equipo identificó los términos de la familia que usa en su proyecto o evaluación",
+          "producto_esperado": "Lista de términos con los documentos donde se usan.",
+          "rol_responsable": "AN"
+        },
+        {
+          "codigo": "GLO.2",
+          "enunciado": "El glosario asocia los términos seleccionados con una referencia a la Parte 1-2",
+          "producto_esperado": "Glosario del proyecto con referencias a la fuente.",
+          "rol_responsable": "AN"
+        },
+        {
+          "codigo": "GLO.3",
+          "enunciado": "Se acordó un significado común para los términos que generan dudas entre el equipo y el cliente",
+          "producto_esperado": "Acta o comentario con el término, la interpretación acordada y la fecha.",
+          "rol_responsable": "AN, CL"
+        }
+      ]
+    },
+    {
+      "codigo": "USO",
+      "nombre": "Uso de los términos",
+      "orden": 2,
+      "items": [
+        {
+          "codigo": "USO.1",
+          "enunciado": "Los requisitos y el plan usan los términos de forma consistente con el glosario",
+          "producto_esperado": "Muestra revisada de requisitos y del plan con observaciones.",
+          "rol_responsable": "AN"
+        },
+        {
+          "codigo": "USO.2",
+          "enunciado": "En la lista de evaluación se entiende cada término que afecta cómo se interpreta un ítem",
+          "producto_esperado": "Muestra de ítems revisados con una referencia al término correspondiente.",
+          "rol_responsable": "EV"
+        }
+      ]
+    }
+  ],
+  "autor": "Julio"
+}

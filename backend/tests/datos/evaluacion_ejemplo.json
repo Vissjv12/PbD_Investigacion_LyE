@@ -1,0 +1,82 @@
+{
+  "evaluacion": {
+    "id": 1,
+    "fecha": "2026-12-09",
+    "evaluador": "Andrés"
+  },
+  "organizacion": {
+    "nombre": "Organización de ejemplo",
+    "numero_personas": 4,
+    "perfil_objetivo": "Básico"
+  },
+  "norma": {
+    "codigo": "29110-5-4",
+    "titulo_resumido": "Guía de desarrollo ágil"
+  },
+  "porcentaje": 62.5,
+  "estado": "En progreso",
+  "apartados": [
+    {
+      "codigo": "E1",
+      "nombre": "Reunión de visión del proyecto",
+      "porcentaje": 100.0,
+      "items": [
+        {
+          "codigo": "TE.PM.1.1",
+          "enunciado": "Se define la visión del proyecto.",
+          "valor": "C",
+          "responsable": "Andrés",
+          "fecha": "2026-12-09",
+          "observacion": "",
+          "evidencias": 1
+        },
+        {
+          "codigo": "TE.PM.1.2",
+          "enunciado": "Se identifican los objetivos del proyecto.",
+          "valor": "C",
+          "responsable": "Andrés",
+          "fecha": "2026-12-09",
+          "observacion": "",
+          "evidencias": 1
+        }
+      ]
+    },
+    {
+      "codigo": "E2",
+      "nombre": "Planificación del proyecto",
+      "porcentaje": 25.0,
+      "items": [
+        {
+          "codigo": "TE.PM.2.1",
+          "enunciado": "Se planifican las actividades.",
+          "valor": "P",
+          "responsable": "Andrés",
+          "fecha": "2026-12-09",
+          "observacion": "Falta actualizar el cronograma.",
+          "evidencias": 0
+        },
+        {
+          "codigo": "TE.PM.2.3",
+          "enunciado": "Se gestionan los riesgos del proyecto.",
+          "valor": "NC",
+          "responsable": "Andrés",
+          "fecha": "2026-12-09",
+          "observacion": "",
+          "evidencias": 0
+        }
+      ]
+    }
+  ],
+  "brechas": [
+    {
+      "item": "TE.PM.2.3",
+      "valor": "NC",
+      "accion_mejora": "Registrar y revisar los riesgos del proyecto."
+    },
+    {
+      "item": "TE.PM.2.1",
+      "valor": "P",
+      "accion_mejora": "Completar y aprobar el cronograma."
+    }
+  ]
+}

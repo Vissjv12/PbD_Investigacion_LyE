@@ -1,0 +1,84 @@
+{
+  "version_esquema": "1.0",
+  "familia": "ISO/IEC 29110",
+  "codigo": "29110-4-1",
+  "codigo_oficial": "ISO/IEC 29110-4-1:2018",
+  "titulo": "Systems and software engineering — Lifecycle profiles for very small entities (VSEs) — Part 4-1: Software engineering – Profile specifications: Generic profile group",
+  "titulo_resumido": "Especificaciones de perfiles de software",
+  "grupo": "Perfiles",
+  "tipo_documento": "IS",
+  "edicion": "2018",
+  "proposito": "Describir qué abarca el Perfil Básico en un proyecto de software (ISO/IEC, 2018).",
+  "introduccion": "Esta parte concreta el alcance del Perfil Básico y reúne elementos de gestión e implementación aplicables a un proyecto de software (ISO/IEC, 2018).\n\nSirve de referencia normativa para verificar que el proyecto cubre las actividades básicas de gestión e implementación de software (ISO/IEC, 2018).",
+  "audiencia": [
+    "Entidades muy pequeñas que desarrollan software",
+    "Evaluadores"
+  ],
+  "perfiles_relacionados": [
+    "Básico"
+  ],
+  "contenido_principal": [
+    "Gestión del proyecto",
+    "Implementación de software"
+  ],
+  "normas_vinculadas": [
+    {
+      "codigo": "29110-1-1",
+      "relacion": "visión general de la serie"
+    }
+  ],
+  "enlace_oficial": "https://www.iso.org/standard/67223.html",
+  "tipo_acceso": "pago",
+  "verificacion_enlace": {
+    "fecha": "2026-11-30",
+    "verificado_por": "Julio [PENDIENTE: verificación manual en navegador; consulta directa HTTP 403]"
+  },
+  "fuentes": [
+    {
+      "referencia_apa": "International Organization for Standardization & International Electrotechnical Commission. (2018). Systems and software engineering — Lifecycle profiles for very small entities (VSEs) — Part 4-1: Software engineering – Profile specifications: Generic profile group (ISO/IEC 29110-4-1:2018). https://www.iso.org/standard/67223.html",
+      "url": "https://www.iso.org/standard/67223.html"
+    }
+  ],
+  "tipo_lista": "conoce_prepara",
+  "nota_lista": "Ejemplo de desarrollo; los ítems verifican que la organización conoce y prepara el Perfil Básico.",
+  "apartados": [
+    {
+      "codigo": "PRE",
+      "nombre": "Comprobaciones de ejemplo",
+      "orden": 1,
+      "items": [
+        {
+          "codigo": "PRE-1",
+          "enunciado": "Está definido el alcance del proyecto que se evaluará",
+          "producto_esperado": "Acuerdo de alcance registrado.",
+          "rol_responsable": "GP"
+        },
+        {
+          "codigo": "PRE-2",
+          "enunciado": "Existe un plan con responsables y entregas",
+          "producto_esperado": "Plan del proyecto con tareas y calendario.",
+          "rol_responsable": "GP"
+        },
+        {
+          "codigo": "PRE-3",
+          "enunciado": "Se cuenta con una especificación de requisitos revisada",
+          "producto_esperado": "Especificación de requisitos validada.",
+          "rol_responsable": "AN"
+        },
+        {
+          "codigo": "PRE-4",
+          "enunciado": "Se registró cómo se verificó el producto frente a esos requisitos",
+          "producto_esperado": "Resultados de pruebas vinculados a requisitos.",
+          "rol_responsable": "PR, QA"
+        },
+        {
+          "codigo": "PRE-5",
+          "enunciado": "Hay evidencia de la entrega del producto acordado",
+          "producto_esperado": "Registro de entrega y aceptación.",
+          "rol_responsable": "LT, CL"
+        }
+      ]
+    }
+  ],
+  "autor": "Julio"
+}

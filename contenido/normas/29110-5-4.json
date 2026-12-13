@@ -1,0 +1,219 @@
+{
+  "version_esquema": "1.0",
+  "familia": "ISO/IEC 29110",
+  "codigo": "29110-5-4",
+  "codigo_oficial": "ISO/IEC 29110-5-4:2025",
+  "titulo": "Systems and software engineering — Life cycle profiles for very small entities (VSEs) — Part 5-4: Agile software development guidelines",
+  "titulo_resumido": "Guía de desarrollo ágil",
+  "grupo": "Guías",
+  "tipo_documento": "IS",
+  "edicion": "2025 (1.ª edición)",
+  "proposito": "Orientar a las VSE que trabajan, o quieren trabajar, con métodos ágiles para que su forma de desarrollar software incorpore las prácticas de la serie ISO/IEC 29110. Se dirige a VSE cuyos productos no son críticos para el negocio ni para la seguridad (ISO/IEC, 2025b)",
+  "introduccion": "La Parte 5-4 es una guía para las VSE que desarrollan software con métodos ágiles y quieren hacerlo sin abandonar las prácticas de la serie ISO/IEC 29110. Se construyó a partir de la guía del Perfil Básico (ISO/IEC 29110-5-1-2): mantiene sus dos procesos, gestión del proyecto e implementación de software, y los reorganiza en siete eventos inspirados principalmente en Scrum y XP. Los eventos son la reunión de visión del proyecto, la reunión de estimación, la planificación del sprint, el sprint, la reunión diaria, la revisión del sprint y la retrospectiva. Cada evento indica qué tareas se realizan, quién participa y qué productos de trabajo recibe y entrega. Además, señala a qué resultados del Perfil Básico contribuye (ISO/IEC, 2025b).\n\nLos roles se adaptan al entorno ágil: cliente, dueño del producto, líder de scrum y desarrolladores. Los desarrolladores asumen, según el momento, las funciones de analista, diseñador y programador del Perfil Básico. La guía presenta como beneficios una mejor planificación y estimación, un seguimiento visible del avance (por ejemplo, con el backlog, la reunión diaria y el gráfico de trabajo pendiente), el control de los cambios, la gestión de riesgos y la reducción del retrabajo. También sirve a las VSE que quieren certificar el Perfil Básico mientras trabajan con un enfoque ágil (ISO/IEC, 2025b). Dentro de la serie, corresponde al perfil ágil del grupo genérico de ingeniería de software (ISO/IEC, 2024a).",
+  "audiencia": [
+    "VSE con un entorno ágil que quieren fortalecerlo",
+    "VSE que ya aplican el Perfil Básico y desean adoptar un enfoque ágil",
+    "Equipos que buscan certificar el Perfil Básico sin abandonar sus prácticas ágiles"
+  ],
+  "perfiles_relacionados": [
+    "Perfil Básico de software (ISO/IEC 29110-4-1 y 29110-5-1-2)",
+    "Perfil ágil del grupo genérico de software (ISO/IEC, 2024a)"
+  ],
+  "contenido_principal": [
+    "Dos procesos con su propósito y sus resultados: gestión ágil del proyecto (PM.O1–PM.O7) e implementación ágil de software (SI.O1–SI.O7).",
+    "Siete eventos ágiles, cada uno con su justificación, su diagrama y su tabla de tareas (TE.PM.x.y, TE.SI.x.y).",
+    "Descripción de roles y competencias, y relación de cada rol con los roles del Perfil Básico.",
+    "Descripción de los productos de trabajo (backlog, sprint backlog, incremento, definición de hecho, gráfico de trabajo pendiente, entre otros).",
+    "Anexos informativos: plantillas de productos de trabajo, panorama de métodos ágiles y cómo se elaboró la guía."
+  ],
+  "normas_vinculadas": [
+    {
+      "codigo": "29110-5-1-2",
+      "relacion": "guía de la que se deriva"
+    },
+    {
+      "codigo": "29110-4-1",
+      "relacion": "especificación del Perfil Básico"
+    },
+    {
+      "codigo": "29110-1-1",
+      "relacion": "visión general"
+    },
+    {
+      "codigo": "29110-1-2",
+      "relacion": "vocabulario"
+    }
+  ],
+  "enlace_oficial": "https://www.iso.org/standard/82668.html",
+  "tipo_acceso": "gratuito",
+  "verificacion_enlace": {
+    "fecha": "2026-11-28",
+    "verificado_por": "Jordy"
+  },
+  "fuentes": [
+    {
+      "referencia_apa": "ISO/IEC. (2024a). ISO/IEC 29110-1-1:2024. Systems and software engineering — Lifecycle profiles for very small entities (VSEs) — Part 1-1: Overview. International Organization for Standardization. https://www.iso.org/standard/85337.html",
+      "url": "https://www.iso.org/standard/85337.html"
+    },
+    {
+      "referencia_apa": "ISO/IEC. (2025b). ISO/IEC 29110-5-4:2025. Systems and software engineering — Life cycle profiles for very small entities (VSEs) — Part 5-4: Agile software development guidelines. International Organization for Standardization. https://www.iso.org/standard/82668.html",
+      "url": "https://www.iso.org/standard/82668.html"
+    }
+  ],
+  "tipo_lista": "tareas",
+  "nota_lista": "Es una guía de gestión e ingeniería. Por eso los ítems se derivan de las tareas de cada evento. Cada código de ítem es el de la tarea en la norma, para mantener la trazabilidad, y el enunciado es una paráfrasis verificable. Roles: CUS (cliente), PO (dueño del producto), SL (líder de scrum), DT (desarrolladores).",
+  "apartados": [
+    {
+      "codigo": "E1",
+      "nombre": "Reunión de visión del proyecto",
+      "orden": 1,
+      "items": [
+        {
+          "codigo": "TE.PM.1.1",
+          "enunciado": "El equipo revisó con el cliente la declaración de misión del producto",
+          "producto_esperado": "Declaración de misión [revisada]",
+          "rol_responsable": "CUS, PO, SL"
+        },
+        {
+          "codigo": "TE.PM.1.2",
+          "enunciado": "Se conformó el equipo de desarrollo y sus integrantes constan en el plan del proyecto",
+          "producto_esperado": "Plan del proyecto con desarrolladores asignados",
+          "rol_responsable": "PO, SL"
+        },
+        {
+          "codigo": "TE.PM.1.4",
+          "enunciado": "Las historias de usuario forman un backlog del producto priorizado según los objetivos del cliente",
+          "producto_esperado": "Backlog del producto [priorizado]",
+          "rol_responsable": "CUS, PO, SL"
+        }
+      ]
+    },
+    {
+      "codigo": "E2",
+      "nombre": "Reunión de estimación",
+      "orden": 2,
+      "items": [
+        {
+          "codigo": "TE.PM.2.1",
+          "enunciado": "Los desarrolladores estimaron cada elemento del backlog del producto",
+          "producto_esperado": "Backlog del producto [estimado]",
+          "rol_responsable": "DT"
+        },
+        {
+          "codigo": "TE.PM.2.3",
+          "enunciado": "Se identificaron y documentaron los riesgos que pueden afectar al proyecto",
+          "producto_esperado": "Riesgos del proyecto [definidos]",
+          "rol_responsable": "DT, SL"
+        }
+      ]
+    },
+    {
+      "codigo": "E3",
+      "nombre": "Planificación del sprint",
+      "orden": 3,
+      "items": [
+        {
+          "codigo": "TE.PM.3.1",
+          "enunciado": "Se definió el objetivo del sprint y se eligieron los elementos según su prioridad",
+          "producto_esperado": "Sprint backlog",
+          "rol_responsable": "CUS, PO, SL, DT"
+        },
+        {
+          "codigo": "TE.SI.3.4",
+          "enunciado": "Cada elemento del sprint backlog tiene criterios y pruebas de aceptación acordados con el cliente",
+          "producto_esperado": "Pruebas de aceptación definidas",
+          "rol_responsable": "CUS, PO"
+        }
+      ]
+    },
+    {
+      "codigo": "E4",
+      "nombre": "Sprint",
+      "orden": 4,
+      "items": [
+        {
+          "codigo": "TE.SI.4.1",
+          "enunciado": "Las pruebas unitarias se diseñan antes de construir cada componente",
+          "producto_esperado": "Pruebas unitarias [verificadas y aprobadas]",
+          "rol_responsable": "DT"
+        },
+        {
+          "codigo": "TE.SI.4.3",
+          "enunciado": "Cada componente pasa sus pruebas unitarias antes de liberarse y los defectos quedan registrados",
+          "producto_esperado": "Resultados de pruebas unitarias [registrados]",
+          "rol_responsable": "DT"
+        },
+        {
+          "codigo": "TE.SI.4.4",
+          "enunciado": "Los componentes se integran de forma continua y se ejecutan pruebas automatizadas",
+          "producto_esperado": "Incremento [probado y corregido]",
+          "rol_responsable": "DT"
+        }
+      ]
+    },
+    {
+      "codigo": "E5",
+      "nombre": "Reunión diaria",
+      "orden": 5,
+      "items": [
+        {
+          "codigo": "TE.PM.5.2",
+          "enunciado": "En la reunión diaria se informan los problemas e impedimentos que ponen en riesgo el objetivo del sprint",
+          "producto_esperado": "Tablero de tareas y riesgos [actualizados]",
+          "rol_responsable": "DT, SL"
+        },
+        {
+          "codigo": "TE.PM.5.4",
+          "enunciado": "El gráfico de trabajo pendiente se analiza para tomar decisiones del proyecto",
+          "producto_esperado": "Gráfico de trabajo pendiente [actualizado]",
+          "rol_responsable": "DT, SL"
+        }
+      ]
+    },
+    {
+      "codigo": "E6",
+      "nombre": "Revisión del sprint",
+      "orden": 6,
+      "items": [
+        {
+          "codigo": "TE.PM.6.1",
+          "enunciado": "El incremento se revisa contra la definición de hecho",
+          "producto_esperado": "Incremento [revisado]",
+          "rol_responsable": "PO, SL, DT"
+        },
+        {
+          "codigo": "TE.PM.6.2",
+          "enunciado": "Se analizan las desviaciones de calendario y presupuesto y las solicitudes de cambio",
+          "producto_esperado": "Registro de reunión; solicitudes de cambio [registradas]",
+          "rol_responsable": "PO, SL, DT"
+        },
+        {
+          "codigo": "TE.PM.6.3",
+          "enunciado": "El dueño del producto verifica y valida la funcionalidad del incremento",
+          "producto_esperado": "Resultados de validación [registrados]",
+          "rol_responsable": "PO, DT"
+        }
+      ]
+    },
+    {
+      "codigo": "E7",
+      "nombre": "Retrospectiva del sprint",
+      "orden": 7,
+      "items": [
+        {
+          "codigo": "TE.PM.7.4",
+          "enunciado": "El equipo identificó y priorizó las mejoras del proceso",
+          "producto_esperado": "Mejoras potenciales [priorizadas]",
+          "rol_responsable": "DT, SL"
+        },
+        {
+          "codigo": "TE.PM.7.5",
+          "enunciado": "Existe un plan para implementar las mejoras priorizadas",
+          "producto_esperado": "Plan de implementación de mejoras",
+          "rol_responsable": "DT, SL"
+        }
+      ]
+    }
+  ],
+  "autor": "Jordy"
+}

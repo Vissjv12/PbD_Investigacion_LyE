@@ -1,0 +1,165 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Norma (parte de una familia) con su ficha M2 y su lista de verificación M4",
+  "description": "Versión 1.0 del esquema (2026-11-30). Base: guía del docente, Tabla 1 (M2, M3), Tabla 5 (Norma, Apartado, Ítem), RF-01, RF-02, RF-04, RF-06, secciones 4.1, 4.7, 5 y 6. Un archivo por norma en contenido/normas/.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version_esquema", "familia", "codigo", "codigo_oficial", "titulo", "titulo_resumido", "grupo", "edicion",
+    "proposito", "introduccion", "audiencia", "perfiles_relacionados", "contenido_principal", "normas_vinculadas",
+    "enlace_oficial", "tipo_acceso", "verificacion_enlace", "fuentes", "tipo_lista", "apartados", "autor"
+  ],
+  "properties": {
+    "version_esquema": {"enum": ["1.0", "2.0"]},
+    "familia": {
+      "description": "Familia a la que pertenece la norma (Tabla 5). Permite agregar otras familias sin cambiar el código (4.1).",
+      "type": "string",
+      "examples": ["ISO/IEC 29110"]
+    },
+    "codigo": {
+      "description": "Identificador corto y único dentro de la familia. Coincide con el nombre del archivo y se usa en normas_vinculadas y en el mapa (RF-03).",
+      "type": "string",
+      "pattern": "^[0-9A-Za-z]+(-[0-9A-Za-z]+)*$",
+      "examples": ["29110-5-4"]
+    },
+    "codigo_oficial": {
+      "description": "Designación completa con año y, si existe, enmienda.",
+      "type": "string",
+      "examples": ["ISO/IEC 29110-5-4:2025", "ISO/IEC 29110-3-2:2018/Amd 1:2025"]
+    },
+    "titulo": {"description": "Título oficial en inglés, tal como figura en el catálogo de ISO.", "type": "string"},
+    "titulo_resumido": {"description": "Título resumido en español (Tabla 6).", "type": "string"},
+    "grupo": {
+      "description": "Tipo de documento para agrupar en M1 (RF-01). Texto libre para que otra familia defina sus propios grupos sin cambiar el código (4.1). En ISO/IEC 29110 se usan los cuatro de RF-01.",
+      "type": "string",
+      "minLength": 1,
+      "examples": ["Visión general", "Perfiles", "Evaluación y certificación", "Guías"]
+    },
+    "tipo_documento": {
+      "description": "Tipo de norma o marco: IS, TR, Marco técnico, Regulación o Criterio PbD.",
+      "enum": ["IS", "TR", "Marco", "Regulacion", "Criterio_PbD"]
+    },
+    "causas_relacionadas": {
+      "description": "Ejes causales del árbol de problemas de la RSL (C1-C6).",
+      "type": "array",
+      "items": {"enum": ["C1", "C2", "C3", "C4", "C5", "C6"]},
+      "uniqueItems": true
+    },
+    "aplicabilidad_aapc": {
+      "description": "Tipo de aplicación a la que aplica el marco o criterio.",
+      "type": "array",
+      "items": {"enum": ["AA", "PC", "Mixto"]},
+      "uniqueItems": true
+    },
+    "glosario": {
+      "description": "Vocabulario compartido jurídico-técnico para reducir ambigüedad (C2/C3).",
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["termino", "definicion_tecnica", "definicion_legal"],
+        "properties": {
+          "termino": {"type": "string", "minLength": 1},
+          "definicion_tecnica": {"type": "string", "minLength": 1},
+          "definicion_legal": {"type": "string", "minLength": 1}
+        }
+      }
+    },
+    "edicion": {"description": "Edición vigente (Tabla 6).", "type": "string", "examples": ["2025", "2018 + Amd 1:2025"]},
+    "proposito": {"type": "string", "minLength": 20},
+    "introduccion": {
+      "description": "Redactada por el equipo con paráfrasis propia y citas APA 7 en el texto (RF-02, sección 5). Nunca copia textual.",
+      "type": "string",
+      "minLength": 200
+    },
+    "audiencia": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "perfiles_relacionados": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "contenido_principal": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "normas_vinculadas": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["codigo", "relacion"],
+        "properties": {
+          "codigo": {"description": "Si coincide con el codigo de otra norma cargada, M2 muestra un enlace a su ficha.", "type": "string"},
+          "relacion": {"description": "Por qué se vincula, en una frase.", "type": "string"}
+        }
+      }
+    },
+    "enlace_oficial": {"description": "Ficha oficial en el catálogo de ISO u otra fuente autorizada (4.7, RF-04).", "type": "string", "format": "uri"},
+    "tipo_acceso": {"description": "Se muestra junto al botón de M3 (4.7).", "enum": ["gratuito", "pago", "institucional"]},
+    "verificacion_enlace": {
+      "description": "4.7: el equipo verifica cada enlace antes de la entrega.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fecha", "verificado_por"],
+      "properties": {
+        "fecha": {"type": "string", "format": "date"},
+        "verificado_por": {"type": "string"},
+        "nota": {"type": "string"}
+      }
+    },
+    "fuentes": {
+      "description": "Referencias APA 7 de las fuentes consultadas (RF-02).",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["referencia_apa"],
+        "properties": {
+          "referencia_apa": {"type": "string"},
+          "url": {"type": "string", "format": "uri"}
+        }
+      }
+    },
+    "tipo_lista": {
+      "description": "Tipo de lista de verificación: tareas, conoce_prepara o criterios_pbd.",
+      "enum": ["tareas", "conoce_prepara", "criterios_pbd"]
+    },
+    "nota_lista": {"description": "Aclaración sobre cómo se derivaron los ítems (por ejemplo, si la norma es de pago).", "type": "string"},
+    "apartados": {
+      "description": "Proceso, actividad o evento (Tabla 5, RF-06). La regla de al menos 5 ítems por norma (sección 6) la comprueba la prueba de contenido, porque JSON Schema no suma ítems entre apartados.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["codigo", "nombre", "orden", "items"],
+        "properties": {
+          "codigo": {"type": "string", "examples": ["GP.1", "E1", "PBD-01"]},
+          "nombre": {"type": "string"},
+          "orden": {"type": "integer", "minimum": 1},
+          "criterio_pbd": {"type": "string", "examples": ["PBD-01"]},
+          "eje_causal": {"type": "string", "examples": ["C1", "C1 / C4"]},
+          "nivel_riesgo": {"enum": ["alto", "medio", "bajo"]},
+          "items": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["codigo", "enunciado", "producto_esperado", "rol_responsable"],
+              "properties": {
+                "codigo": {"type": "string", "examples": ["GP.1.1", "PBD-01.1"]},
+                "enunciado": {"description": "Afirmación verificable en tiempo presente o pasado.", "type": "string"},
+                "producto_esperado": {"description": "Evidencia esperada (Tabla 7).", "type": "string"},
+                "rol_responsable": {"description": "Siglas separadas por coma, según los roles de la norma o del equipo PbD.", "type": "string"},
+                "criterio_pbd": {"type": "string", "examples": ["PBD-01"]},
+                "eje_causal": {"type": "string", "examples": ["C1", "C4"]},
+                "fuente_regulatoria": {"type": "string", "examples": ["GDPR Art. 25", "ISO/IEC 29100"]},
+                "tipo_evidencia_esperada": {
+                  "enum": ["inventario_datos", "flujo_consentimiento", "inventario_sdk", "modelo_amenazas", "prueba_defecto", "matriz_trazabilidad", "acta_interesados", "otro"]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "autor": {"type": "string"},
+    "revisor": {"description": "Integrante que hizo la revisión cruzada.", "type": "string"}
+  }
+}

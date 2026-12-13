@@ -1,0 +1,100 @@
+{
+  "version_esquema": "1.0",
+  "familia": "ISO/IEC 29110",
+  "codigo": "29110-4-1",
+  "codigo_oficial": "ISO/IEC 29110-4-1:2018",
+  "titulo": "Systems and software engineering — Lifecycle profiles for very small entities (VSEs) — Part 4-1: Software engineering – Profile specifications: Generic profile group",
+  "titulo_resumido": "Especificaciones de perfiles de software del grupo genérico",
+  "grupo": "Perfiles",
+  "tipo_documento": "IS",
+  "edicion": "2018",
+  "proposito": "Especificar el contenido del Perfil Básico para el desarrollo de software (ISO/IEC, 2018).",
+  "introduccion": "La Parte 4-1 describe el Perfil Básico desde la perspectiva de una entidad muy pequeña que desarrolla software en un solo proyecto a la vez. El perfil reúne elementos de gestión del proyecto e implementación de software y los vincula con procesos de ciclo de vida (ISO/IEC, 2018).\n\nEsta especificación sirve de base normativa para la guía de aplicación del Perfil Básico y para las evaluaciones de conformidad sobre los procesos de software (ISO/IEC, 2018).",
+  "audiencia": [
+    "Entidades muy pequeñas que desarrollan software",
+    "Clientes y responsables de revisar la aplicación del perfil"
+  ],
+  "perfiles_relacionados": [
+    "Básico"
+  ],
+  "contenido_principal": [
+    "Alcance del Perfil Básico aplicado a un proyecto.",
+    "Elementos de gestión del proyecto e implementación de software.",
+    "Correspondencia con procesos de ISO/IEC/IEEE 12207."
+  ],
+  "normas_vinculadas": [
+    {
+      "codigo": "29110-1-1",
+      "relacion": "visión general de la serie"
+    },
+    {
+      "codigo": "29110-2-1",
+      "relacion": "marco y taxonomía de perfiles"
+    },
+    {
+      "codigo": "29110-5-1-2",
+      "relacion": "guía de gestión e ingeniería para el Perfil Básico"
+    }
+  ],
+  "enlace_oficial": "https://www.iso.org/standard/67223.html",
+  "tipo_acceso": "pago",
+  "verificacion_enlace": {
+    "fecha": "2026-12-05",
+    "verificado_por": "Codex (consulta web pública en apoyo a Julio)"
+  },
+  "fuentes": [
+    {
+      "referencia_apa": "International Organization for Standardization & International Electrotechnical Commission. (2018). Systems and software engineering — Lifecycle profiles for very small entities (VSEs) — Part 4-1: Software engineering – Profile specifications: Generic profile group (ISO/IEC 29110-4-1:2018). https://www.iso.org/standard/67223.html",
+      "url": "https://www.iso.org/standard/67223.html"
+    }
+  ],
+  "tipo_lista": "conoce_prepara",
+  "nota_lista": "Es una especificación de perfil; por ello los ítems verifican que la organización conoce y prepara los elementos del Perfil Básico en su proyecto. La ficha incluye cinco ítems académicos con evidencia esperada y rol sugerido (propuestas académicas para la lista de verificación).",
+  "apartados": [
+    {
+      "codigo": "GP",
+      "nombre": "Gestión del proyecto",
+      "orden": 1,
+      "items": [
+        {
+          "codigo": "GP.1",
+          "enunciado": "El proyecto de software tiene un alcance acordado con el cliente",
+          "producto_esperado": "Enunciado del trabajo revisado o acuerdo de alcance registrado.",
+          "rol_responsable": "GP"
+        },
+        {
+          "codigo": "GP.2",
+          "enunciado": "El plan identifica las tareas, sus responsables y las entregas previstas",
+          "producto_esperado": "Plan del proyecto con tareas, responsables y calendario.",
+          "rol_responsable": "GP"
+        }
+      ]
+    },
+    {
+      "codigo": "IS",
+      "nombre": "Implementación de software",
+      "orden": 2,
+      "items": [
+        {
+          "codigo": "IS.1",
+          "enunciado": "Los requisitos del producto tienen constancia de revisión y validación",
+          "producto_esperado": "Especificación de requisitos y registro de su revisión y validación.",
+          "rol_responsable": "AN"
+        },
+        {
+          "codigo": "IS.2",
+          "enunciado": "Se verificó el software construido frente a los requisitos del proyecto",
+          "producto_esperado": "Resultados de pruebas vinculados a los requisitos verificados.",
+          "rol_responsable": "PR, QA"
+        },
+        {
+          "codigo": "IS.3",
+          "enunciado": "La entrega identifica la versión del software, sus guías y su aceptación por parte del cliente",
+          "producto_esperado": "Registro de entrega con versión, documentación y constancia de aceptación.",
+          "rol_responsable": "LT, CL"
+        }
+      ]
+    }
+  ],
+  "autor": "Julio"
+}

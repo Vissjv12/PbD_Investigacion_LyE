@@ -1,0 +1,140 @@
+{
+  "version_esquema": "2.0",
+  "familia": "PbD-ReqGuide AA/PC",
+  "codigo": "gdpr-menores",
+  "codigo_oficial": "GDPR (UE) 2016/679 — Arts. 7, 8 y 25",
+  "titulo": "General Data Protection Regulation — Conditions for consent, child's consent and Data protection by design and by default",
+  "titulo_resumido": "GDPR Arts. 7, 8 y 25 (Menores y PbD)",
+  "grupo": "Marcos regulatorios",
+  "tipo_documento": "Regulacion",
+  "edicion": "2016 (referencia vigente)",
+  "causas_relacionadas": ["C1", "C3", "C4", "C6"],
+  "aplicabilidad_aapc": ["AA", "PC", "Mixto"],
+  "proposito": "Traducir las obligaciones regulatorias europeas de referencia sobre consentimiento demostrable (Art. 7), consentimiento infantil (Art. 8) y protección de datos desde el diseño y por defecto (Art. 25) en requisitos técnicos verificables.",
+  "introduccion": "El Reglamento General de Protección de Datos (GDPR) constituye el marco regulatorio de referencia internacional para la operacionalización de Privacy by Design en servicios digitales dirigidos a menores. Sus artículos 7, 8 y 25 exigen que el consentimiento sea demostrable y fácilmente revocable, que se realicen esfuerzos razonables para verificar la autorización parental según la tecnología disponible, y que las medidas técnicas de minimización y privacidad por defecto se integren desde el diseño.\n\nEsta ficha apoya a los equipos de desarrollo a reducir la ambigüedad normativa (C3) traduciendo estos artículos en requisitos comprobables dentro del flujo de ingeniería de requisitos de aplicaciones AA y PC.",
+  "audiencia": [
+    "Oficiales de protección de datos (DPO) y asesores legales",
+    "Ingenieros de requisitos y gerentes de producto AA/PC",
+    "Arquitectos y auditores de cumplimiento"
+  ],
+  "perfiles_relacionados": ["Age Assurance (AA)", "Parental Control (PC)", "Sistema Mixto AA/PC"],
+  "contenido_principal": [
+    "Artículo 7: Demostrabilidad, claridad y facilidad de retirada del consentimiento.",
+    "Artículo 8: Condiciones del consentimiento del menor y verificación razonable de autorización parental.",
+    "Artículo 25.1: Protección de datos desde el diseño (minimización, seudonimización y salvaguardas).",
+    "Artículo 25.2: Protección de datos por defecto (cantidad, extensión, plazo de conservación y accesibilidad)."
+  ],
+  "glosario": [
+    {
+      "termino": "Consentimiento del menor (Art. 8)",
+      "definicion_tecnica": "Flujo diferenciado por rango etario que solicita y registra autorización del titular de responsabilidad parental cuando el usuario está bajo el umbral aplicable.",
+      "definicion_legal": "Licitud del tratamiento en servicios de la sociedad de la información ofrecidos directamente a niños."
+    },
+    {
+      "termino": "Retirada tan fácil como el otorgamiento (Art. 7.3)",
+      "definicion_tecnica": "Control visible en la interfaz con igual o menor número de pasos para revocar permisos/monitoreo que para otorgarlos.",
+      "definicion_legal": "Derecho del interesado a retirar su consentimiento en cualquier momento sin obstáculos desproporcionados."
+    }
+  ],
+  "normas_vinculadas": [
+    {
+      "codigo": "pbd-aapc-base",
+      "relacion": "integra las obligaciones de los Arts. 7, 8 y 25 en PBD-01, PBD-03 y PBD-04"
+    },
+    {
+      "codigo": "iso-29100",
+      "relacion": "aporta definiciones técnicas complementarias para los controles de PII"
+    }
+  ],
+  "enlace_oficial": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+  "tipo_acceso": "gratuito",
+  "verificacion_enlace": {
+    "fecha": "2026-12-12",
+    "verificado_por": "Equipo de investigación PbD-ReqGuide AA/PC"
+  },
+  "fuentes": [
+    {
+      "referencia_apa": "European Parliament and Council. (2016). Regulation (EU) 2016/679 (General Data Protection Regulation), Articles 7, 8, and 25. Official Journal of the European Union. https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+    },
+    {
+      "referencia_apa": "Tunca, M. (2024). Privacy by design: A systematic literature review of European and British regulatory perspectives for software and information engineering. ICSIE 2024.",
+      "url": "https://doi.org/10.1145/3708635.3708639"
+    }
+  ],
+  "tipo_lista": "criterios_pbd",
+  "nota_lista": "Verificación técnica de referencia inspirada en los artículos 7, 8 y 25 del GDPR; no sustituye dictamen legal formal.",
+  "apartados": [
+    {
+      "codigo": "GDPR-7-8",
+      "nombre": "Consentimiento demostrable y protección infantil (Arts. 7 y 8)",
+      "orden": 1,
+      "criterio_pbd": "PBD-04",
+      "eje_causal": "C3",
+      "nivel_riesgo": "alto",
+      "items": [
+        {
+          "codigo": "GDPR-7.1",
+          "enunciado": "El sistema registra prueba auditable del consentimiento otorgado (qué finalidad, cuándo, versión de política y quién autorizó) sin almacenar datos excesivos.",
+          "producto_esperado": "Esquema de registro de consentimiento y pruebas de trazabilidad.",
+          "rol_responsable": "AS, DPO",
+          "criterio_pbd": "PBD-04",
+          "eje_causal": "C3",
+          "fuente_regulatoria": "GDPR Art. 7.1",
+          "tipo_evidencia_esperada": "flujo_consentimiento"
+        },
+        {
+          "codigo": "GDPR-7.2",
+          "enunciado": "La retirada del consentimiento está disponible con una fricción equivalente o menor a la de su otorgamiento y detiene efectivamente el tratamiento asociado.",
+          "producto_esperado": "Flujo de revocación y caso de prueba de cese de tratamiento.",
+          "rol_responsable": "UX, QA",
+          "criterio_pbd": "PBD-04",
+          "eje_causal": "C3",
+          "fuente_regulatoria": "GDPR Art. 7.3",
+          "tipo_evidencia_esperada": "flujo_consentimiento"
+        },
+        {
+          "codigo": "GDPR-8.1",
+          "enunciado": "La verificación de autorización parental utiliza un mecanismo proporcionado y no invasivo acorde a la tecnología disponible, evitando recopilar documentos de identidad innecesarios.",
+          "producto_esperado": "Especificación del flujo de verificación parental y análisis de minimización.",
+          "rol_responsable": "AR, DPO",
+          "criterio_pbd": "PBD-01",
+          "eje_causal": "C1",
+          "fuente_regulatoria": "GDPR Art. 8.2",
+          "tipo_evidencia_esperada": "flujo_consentimiento"
+        }
+      ]
+    },
+    {
+      "codigo": "GDPR-25",
+      "nombre": "Protección de datos desde el diseño y por defecto (Art. 25)",
+      "orden": 2,
+      "criterio_pbd": "PBD-03",
+      "eje_causal": "C1",
+      "nivel_riesgo": "alto",
+      "items": [
+        {
+          "codigo": "GDPR-25.1",
+          "enunciado": "Se aplican medidas técnicas tempranas (minimización, seudonimización, separación de roles) documentadas antes de la implementación.",
+          "producto_esperado": "Especificación arquitectónica de salvaguardas PbD.",
+          "rol_responsable": "AS, SEG",
+          "criterio_pbd": "PBD-01",
+          "eje_causal": "C1",
+          "fuente_regulatoria": "GDPR Art. 25.1",
+          "tipo_evidencia_esperada": "inventario_datos"
+        },
+        {
+          "codigo": "GDPR-25.2",
+          "enunciado": "Por defecto solo se tratan los datos estrictamente necesarios en cantidad, extensión, plazo de conservación y accesibilidad.",
+          "producto_esperado": "Pruebas de valores por defecto y política ejecutable de retención.",
+          "rol_responsable": "QA, AS",
+          "criterio_pbd": "PBD-03",
+          "eje_causal": "C6",
+          "fuente_regulatoria": "GDPR Art. 25.2",
+          "tipo_evidencia_esperada": "prueba_defecto"
+        }
+      ]
+    }
+  ],
+  "autor": "Jordy Viscaino"
+}

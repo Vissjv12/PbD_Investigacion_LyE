@@ -1,0 +1,131 @@
+{
+  "version_esquema": "1.0",
+  "familia": "ISO/IEC 29110",
+  "codigo": "29110-3-2",
+  "codigo_oficial": "ISO/IEC 29110-3-2:2018 + Amd 1:2025",
+  "titulo": "Systems and software engineering — Lifecycle profiles for Very Small Entities (VSEs) — Part 3-2: Conformity certification scheme",
+  "titulo_resumido": "Esquema de certificación de conformidad",
+  "grupo": "Evaluación y certificación",
+  "tipo_documento": "IS",
+  "edicion": "2018 + Amd 1:2025 (la edición de 2018 fue confirmada por ISO en 2024)",
+  "proposito": "Fijar las reglas para certificar que una VSE implementó procesos de ingeniería de sistemas, de ingeniería de software o de prestación de servicios conformes con las especificaciones de perfil de ISO/IEC 29110-4-m, y dar a los clientes confianza sobre cómo se otorgó esa certificación (ISO/IEC, 2018a)",
+  "introduccion": "La Parte 3-2 define el esquema con el que un organismo independiente certifica que una entidad muy pequeña aplica procesos de ingeniería de sistemas, de ingeniería de software o de prestación de servicios conformes con alguna especificación de perfil de la serie, por ejemplo la del Perfil Básico. Se trata de una evaluación de la conformidad por tercera parte, de modo que la certificación la otorgan organismos certificadores. Lo que se certifica son los procesos, no un sistema de gestión ni los productos: la certificación no garantiza que el software o los sistemas que entrega la VSE sean adecuados (ISO/IEC, 2018a).\n\nEl documento se pensó sobre todo como criterio para acreditar o evaluar entre pares a los organismos que quieren certificar a VSE, aunque también sirve a cualquier persona que participe en estas auditorías. El resultado habitual de la certificación es un documento o un certificado de conformidad con el perfil (ISO/IEC, 2018a). La Enmienda 1 de 2025 eliminó la obligación de recertificar cada tres años (ISO/IEC, 2025a). La Parte 1-1 aclara que este tipo de documentos se dirige principalmente a quienes realizan las certificaciones y a quienes patrocinan la auditoría (ISO/IEC, 2024a).",
+  "audiencia": [
+    "Organismos certificadores y sus auditores",
+    "Organismos de acreditación",
+    "VSE que buscan certificarse y quienes patrocinan la auditoría",
+    "Clientes de las VSE (ISO/IEC, 2018a, 2024a)"
+  ],
+  "perfiles_relacionados": [
+    "Perfiles especificados en ISO/IEC 29110-4-m, por ejemplo 29110-4-1 (software) y 29110-4-3 (prestación de servicios)"
+  ],
+  "contenido_principal": [
+    "Reglas para certificar la implementación de procesos conforme a ISO/IEC 29110-4-m.",
+    "Requisitos generales para los organismos que auditan y certifican a VSE, apoyados en ISO/IEC 17065.",
+    "La VSE define sus propios procesos y cómo los organiza; el organismo certificador debe tener en cuenta la cultura y las prácticas de la VSE que se certifica.",
+    "Forma de la declaración de conformidad (documento o certificado).",
+    "Diferencia con la certificación basada en evaluación de procesos (ISO/IEC 29110-3-3).",
+    "Enmienda 1:2025: eliminación del requisito de recertificación cada tres años."
+  ],
+  "normas_vinculadas": [
+    {
+      "codigo": "29110-4-1",
+      "relacion": "especificaciones contra las que se certifica"
+    },
+    {
+      "codigo": "29110-4-3",
+      "relacion": "especificaciones contra las que se certifica"
+    },
+    {
+      "codigo": "ISO/IEC 17000",
+      "relacion": "evaluación de la conformidad"
+    },
+    {
+      "codigo": "ISO/IEC 17065",
+      "relacion": "requisitos para los organismos que certifican productos, procesos y servicios"
+    },
+    {
+      "codigo": "29110-3-3",
+      "relacion": "esquema basado en evaluación de procesos y modelos de madurez"
+    },
+    {
+      "codigo": "29110-3-1",
+      "relacion": "guía de evaluación"
+    }
+  ],
+  "enlace_oficial": "https://www.iso.org/standard/62732.html",
+  "tipo_acceso": "pago",
+  "verificacion_enlace": {
+    "fecha": "2026-11-28",
+    "verificado_por": "Jordy"
+  },
+  "fuentes": [
+    {
+      "referencia_apa": "ISO/IEC. (2018a). ISO/IEC 29110-3-2:2018. Systems and software engineering — Lifecycle profiles for very small entities (VSEs) — Part 3-2: Conformity certification scheme. International Organization for Standardization. https://www.iso.org/standard/62732.html",
+      "url": "https://www.iso.org/standard/62732.html"
+    },
+    {
+      "referencia_apa": "ISO/IEC. (2024a). ISO/IEC 29110-1-1:2024. Systems and software engineering — Lifecycle profiles for very small entities (VSEs) — Part 1-1: Overview. International Organization for Standardization. https://www.iso.org/standard/85337.html",
+      "url": "https://www.iso.org/standard/85337.html"
+    },
+    {
+      "referencia_apa": "ISO/IEC. (2025a). ISO/IEC 29110-3-2:2018/Amd 1:2025. Systems and software engineering — Lifecycle profiles for very small entities (VSEs) — Part 3-2: Conformity certification scheme — Amendment 1: Removal of requirement for 3-year recertification. International Organization for Standardization. https://www.iso.org/standard/91116.html",
+      "url": "https://www.iso.org/standard/91116.html"
+    }
+  ],
+  "tipo_lista": "conoce_prepara",
+  "nota_lista": "Es un documento de certificación. Por eso los ítems verifican que la organización conoce y prepara lo que la parte establece. Los ítems CE.1.3 y CE.2.1 son los dos ejemplos que da la guía del docente para esta parte.",
+  "apartados": [
+    {
+      "codigo": "CE.1",
+      "nombre": "Preparación para la certificación",
+      "orden": 1,
+      "items": [
+        {
+          "codigo": "CE.1.1",
+          "enunciado": "La organización identificó la especificación de perfil contra la que quiere certificarse (por ejemplo, el Perfil Básico de 29110-4-1)",
+          "producto_esperado": "Perfil objetivo definido",
+          "rol_responsable": "GP"
+        },
+        {
+          "codigo": "CE.1.2",
+          "enunciado": "La organización sabe que se certifican sus procesos, no sus productos ni un sistema de gestión",
+          "producto_esperado": "Acta de revisión con el equipo",
+          "rol_responsable": "GP"
+        },
+        {
+          "codigo": "CE.1.3",
+          "enunciado": "Existe la documentación requerida para una auditoría",
+          "producto_esperado": "Productos de trabajo de los procesos (carpeta de evidencias)",
+          "rol_responsable": "GP, LT"
+        }
+      ]
+    },
+    {
+      "codigo": "CE.2",
+      "nombre": "Auditoría y certificado",
+      "orden": 2,
+      "items": [
+        {
+          "codigo": "CE.2.1",
+          "enunciado": "Se seleccionó un organismo certificador acreditado",
+          "producto_esperado": "Registro de selección del organismo",
+          "rol_responsable": "GP"
+        },
+        {
+          "codigo": "CE.2.2",
+          "enunciado": "El alcance y la fecha de la auditoría están acordados con el organismo certificador",
+          "producto_esperado": "Plan de auditoría acordado",
+          "rol_responsable": "GP"
+        },
+        {
+          "codigo": "CE.2.3",
+          "enunciado": "La organización conoce que la Enmienda 1:2025 eliminó la recertificación obligatoria cada tres años y registró las condiciones de vigencia que fija su organismo certificador",
+          "producto_esperado": "Condiciones de vigencia registradas",
+          "rol_responsable": "GP"
+        }
+      ]
+    }
+  ],
+  "autor": "Jordy"
+}

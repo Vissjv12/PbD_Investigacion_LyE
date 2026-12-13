@@ -1,0 +1,129 @@
+{
+  "version_esquema": "1.0",
+  "familia": "ISO/IEC 29110",
+  "codigo": "29110-5-3",
+  "codigo_oficial": "ISO/IEC TR 29110-5-3:2018",
+  "titulo": "Systems and software engineering — Lifecycle profiles for Very Small Entities (VSEs) — Part 5-3: Service delivery guidelines",
+  "titulo_resumido": "Guía de prestación de servicios",
+  "grupo": "Guías",
+  "tipo_documento": "TR",
+  "edicion": "2018 (1.ª edición; ISO anuncia una nueva edición)",
+  "proposito": "Ayudar a las VSE a establecer procesos para prestar servicios a sus clientes de forma eficaz y eficiente, ya sea como proveedor interno o externo (ISO/IEC, 2018b)",
+  "introduccion": "La Parte 5-3 es un informe técnico para las entidades muy pequeñas que, además de desarrollar, o en lugar de hacerlo, prestan servicios a sus clientes. Estos clientes pueden ser áreas de la propia organización (proveedor interno) o empresas externas (proveedor externo). La guía organiza la prestación del servicio en cuatro procesos de ciclo de vida: gobierno, control del servicio, relación del servicio e incidentes del servicio. Su objetivo es apoyar la operación de los sistemas y del software una vez desarrollados e instalados (ISO/IEC, 2018b).\n\nLa guía no pretende que todas las organizaciones trabajen igual: cada VSE adapta sus objetivos e iniciativas a sus necesidades. Las tareas se relacionan por sus entradas y salidas, y la numeración no impone un orden de ejecución. Puede usarse sola, si la VSE solo presta servicios, o junto con las guías de gestión e ingeniería de la serie (ISO/IEC, 2018b). Según la Parte 1-1, el grupo de perfiles de prestación de servicios se dirige a VSE que quieren gestionar mejor estos servicios para ganar competitividad y competencia (ISO/IEC, 2024a).",
+  "audiencia": [
+    "VSE que prestan servicios de TI, solo servicios o junto con el desarrollo de sistemas o software, sobre productos propios o desarrollados por otros (ISO/IEC, 2018b, 2024a)"
+  ],
+  "perfiles_relacionados": [
+    "Grupo de perfiles de prestación de servicios (especificado en ISO/IEC 29110-4-3)"
+  ],
+  "contenido_principal": [
+    "Cuatro procesos de prestación de servicios: gobierno, control del servicio, relación del servicio e incidentes del servicio.",
+    "Tareas relacionadas por sus entradas y salidas, sin un orden de ejecución obligatorio.",
+    "Uso independiente o combinado con las guías de gestión e ingeniería de la serie.",
+    "Roles propios del servicio: gerente del servicio (SM), gerente de relaciones (RM), gerente de control (CM), gerente de incidentes (IM), practicante (PT) y cliente (CUS); en una VSE una persona puede asumir varios.",
+    "Productos clave definidos en sus términos: política de prestación del servicio, catálogo de servicios, acuerdo de nivel de servicio (SLA) y solicitud de cambio del servicio."
+  ],
+  "normas_vinculadas": [
+    {
+      "codigo": "29110-4-3",
+      "relacion": "especificación del grupo de prestación de servicios"
+    },
+    {
+      "codigo": "29110-5-1-2",
+      "relacion": "guía de gestión e ingeniería con la que puede combinarse"
+    },
+    {
+      "codigo": "29110-3-2",
+      "relacion": "la certificación incluye procesos de prestación de servicios"
+    },
+    {
+      "codigo": "29110-1-1",
+      "relacion": "visión general"
+    }
+  ],
+  "enlace_oficial": "https://www.iso.org/standard/69049.html",
+  "tipo_acceso": "pago",
+  "verificacion_enlace": {
+    "fecha": "2026-11-28",
+    "verificado_por": "Jordy"
+  },
+  "fuentes": [
+    {
+      "referencia_apa": "ISO/IEC. (2018b). ISO/IEC TR 29110-5-3:2018. Systems and software engineering — Lifecycle profiles for very small entities (VSEs) — Part 5-3: Service delivery guidelines. International Organization for Standardization. https://www.iso.org/standard/69049.html",
+      "url": "https://www.iso.org/standard/69049.html"
+    },
+    {
+      "referencia_apa": "ISO/IEC. (2024a). ISO/IEC 29110-1-1:2024. Systems and software engineering — Lifecycle profiles for very small entities (VSEs) — Part 1-1: Overview. International Organization for Standardization. https://www.iso.org/standard/85337.html",
+      "url": "https://www.iso.org/standard/85337.html"
+    }
+  ],
+  "tipo_lista": "tareas",
+  "nota_lista": "Es una guía de gestión e ingeniería, por lo que sus ítems deberían derivarse de las tareas de cada actividad. La norma es de pago y su vista previa pública no incluye las actividades ni las tareas. Por eso los ítems se derivan de los cuatro procesos, y los productos y roles se toman de los términos que la propia norma define (ISO/IEC, 2018b). Las responsabilidades asignadas a cada rol siguen sus definiciones: RM gestiona la relación con clientes y proveedores y el catálogo; CM aprueba o rechaza los cambios; IM gestiona los incidentes; SM dirige la prestación.",
+  "apartados": [
+    {
+      "codigo": "GOB",
+      "nombre": "Gobierno",
+      "orden": 1,
+      "items": [
+        {
+          "codigo": "GOB.1",
+          "enunciado": "La VSE tiene una política de prestación del servicio con sus objetivos",
+          "producto_esperado": "Política de prestación del servicio",
+          "rol_responsable": "SM"
+        },
+        {
+          "codigo": "GOB.2",
+          "enunciado": "Los servicios que se ofrecen a clientes internos o externos están documentados",
+          "producto_esperado": "Catálogo de servicios",
+          "rol_responsable": "SM, RM"
+        }
+      ]
+    },
+    {
+      "codigo": "CTL",
+      "nombre": "Control del servicio",
+      "orden": 2,
+      "items": [
+        {
+          "codigo": "CTL.1",
+          "enunciado": "Cada cambio en un elemento de configuración se registra como solicitud y se aprueba o rechaza antes de aplicarse",
+          "producto_esperado": "Solicitudes de cambio del servicio [registradas]",
+          "rol_responsable": "CM"
+        }
+      ]
+    },
+    {
+      "codigo": "REL",
+      "nombre": "Relación del servicio",
+      "orden": 3,
+      "items": [
+        {
+          "codigo": "REL.1",
+          "enunciado": "Los servicios y sus metas están acordados por escrito con el cliente",
+          "producto_esperado": "Acuerdo de nivel de servicio (SLA)",
+          "rol_responsable": "RM, CUS"
+        }
+      ]
+    },
+    {
+      "codigo": "INC",
+      "nombre": "Incidentes del servicio",
+      "orden": 4,
+      "items": [
+        {
+          "codigo": "INC.1",
+          "enunciado": "Los incidentes se registran cuando ocurren y se asigna quién los atiende",
+          "producto_esperado": "Registro de incidentes",
+          "rol_responsable": "IM, PT"
+        },
+        {
+          "codigo": "INC.2",
+          "enunciado": "Los incidentes se resuelven y se cierran informando al cliente",
+          "producto_esperado": "Incidentes cerrados con su solución",
+          "rol_responsable": "IM"
+        }
+      ]
+    }
+  ],
+  "autor": "Jordy"
+}

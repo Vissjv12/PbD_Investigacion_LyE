@@ -1,0 +1,310 @@
+{
+  "version_esquema": "2.0",
+  "familia": "PbD-ReqGuide AA/PC",
+  "codigo": "pbd-aapc-base",
+  "codigo_oficial": "PbD-ReqGuide AA/PC v1.0 (PBD-01..PBD-07)",
+  "titulo": "Privacy by Design Requirements Guide for Age Assurance and Parental Control Applications",
+  "titulo_resumido": "Lista base de criterios PbD para AA/PC",
+  "grupo": "Criterios PbD",
+  "tipo_documento": "Criterio_PbD",
+  "edicion": "2026",
+  "causas_relacionadas": ["C1", "C2", "C3", "C4", "C5", "C6"],
+  "aplicabilidad_aapc": ["AA", "PC", "Mixto"],
+  "proposito": "Operacionalizar los siete criterios verificables de Privacy by Design derivados de la Revisión Sistemática de Literatura (PBD-01 a PBD-07) en requisitos comprobables desde las primeras etapas de ingeniería de requisitos en aplicaciones de Age Assurance (AA) y Parental Control (PC).",
+  "introduccion": "Las aplicaciones de verificación de edad (Age Assurance, AA) y control parental (Parental Control, PC) enfrentan una paradoja entre protección infantil e invasividad: para supervisar o restringir contenidos suelen recopilar identificadores, biometría o trazas persistentes e integrar SDKs de terceros (Feal et al., 2020; Boele et al., 2026). Esta ficha consolida los siete criterios PbD derivados de 15 estudios de la RSL (2024–2026) para atender directamente la omisión temprana de requisitos de privacidad (C1) y mitigar el uso de SDKs no auditados (C4), la presión comercial (C6) y las brechas jurídico-técnicas y de amenazas (C2, C3, C5).\n\nCada apartado corresponde a un criterio (PBD-01 a PBD-07) y desglosa ítems verificables con su evidencia esperada, eje causal y fuente normativa o técnica, permitiendo evaluar proyectos AA/PC antes de fijar decisiones arquitectónicas irreversibles.",
+  "audiencia": [
+    "Ingenieros de requisitos y analistas funcionales de apps AA/PC",
+    "Arquitectos de software y responsables de seguridad/privacidad",
+    "Especialistas legales y oficiales de protección de datos (DPO)",
+    "Equipos de aseguramiento de calidad (QA) y auditores"
+  ],
+  "perfiles_relacionados": [
+    "Age Assurance (AA)",
+    "Parental Control (PC)",
+    "Sistema Mixto AA/PC"
+  ],
+  "contenido_principal": [
+    "PBD-01: Finalidad declarada y minimización al atributo mínimo (umbral de edad sin identidad completa).",
+    "PBD-02: Proporcionalidad del monitoreo y autonomía progresiva del adolescente.",
+    "PBD-03: Privacidad por defecto sin depender de ajustes manuales del usuario.",
+    "PBD-04: Transparencia legible por edad, consentimiento verificable y plazos de retención.",
+    "PBD-05: Inventario y gobernanza de terceros, SDKs analíticos y transferencias de datos.",
+    "PBD-06: Modelado de amenazas (STRIDE/LINDDUN) y evaluación crítica de PETs/clasificadores.",
+    "PBD-07: Trazabilidad continua entre obligación, requisito, arquitectura, prueba y evidencia."
+  ],
+  "glosario": [
+    {
+      "termino": "Minimización al atributo mínimo",
+      "definicion_tecnica": "Validar únicamente un predicado booleano (p. ej. edad >= 18 mediante ZKP/VC) sin almacenar fecha de nacimiento ni documento.",
+      "definicion_legal": "Principio de limitación de datos personales a lo estrictamente adecuado, pertinente y necesario para la finalidad protectora (GDPR Art. 5.1.c; ISO/IEC 29100)."
+    },
+    {
+      "termino": "Privacidad por defecto",
+      "definicion_tecnica": "Configuración inicial de flags, permisos y telemetría en el estado más restrictivo posible antes de cualquier intervención del usuario.",
+      "definicion_legal": "Obligación de garantizar que por defecto solo se traten los datos necesarios para cada fin específico sin accesibilidad indeterminada (GDPR Art. 25.2)."
+    },
+    {
+      "termino": "Consentimiento verificable",
+      "definicion_tecnica": "Registro auditable y revocable de autorización parental o del menor vinculado a cada finalidad y flujo de datos en tiempo de ejecución.",
+      "definicion_legal": "Manifestación libre, específica, informada e inequívoca demostrable por el responsable y adaptada a la edad del menor (GDPR Arts. 7 y 8)."
+    },
+    {
+      "termino": "Dependencia / SDK de terceros",
+      "definicion_tecnica": "Biblioteca externa (analítica, verificación, publicidad, nube) compilada o invocada por la app con capacidad de recolectar identificadores o telemetría.",
+      "definicion_legal": "Encargado del tratamiento o destinatario externo que requiere base jurídica, inventario y límites contractuales de transferencia."
+    }
+  ],
+  "normas_vinculadas": [
+    {
+      "codigo": "iso-29100",
+      "relacion": "provee terminología y principios de referencia de privacidad (minimización, finalidad y salvaguardas)"
+    },
+    {
+      "codigo": "owasp-a04",
+      "relacion": "fundamenta la prevención de fallas de diseño inseguro y el modelado temprano de amenazas (C1 y C5)"
+    },
+    {
+      "codigo": "gdpr-menores",
+      "relacion": "establece obligaciones de consentimiento verificable, protección infantil y privacidad desde el diseño (Arts. 7, 8 y 25)"
+    }
+  ],
+  "enlace_oficial": "https://www.iso.org/standard/85938.html",
+  "tipo_acceso": "gratuito",
+  "verificacion_enlace": {
+    "fecha": "2026-12-12",
+    "verificado_por": "Equipo de investigación PbD-ReqGuide AA/PC"
+  },
+  "fuentes": [
+    {
+      "referencia_apa": "Hyeon, D., Park, S., Youm, H. Y., & Jeong, J. Y. (2026). A privacy-preserving online age verification system with a trust framework using decentralized identifier and zero-knowledge proofs. KICS, 51(8), 1656.",
+      "url": "https://doi.org/10.7840/kics.2026.51.8.1656"
+    },
+    {
+      "referencia_apa": "Pantelelis, M., & Kalloniatis, C. (2026). PAM: A domain-specific language for specifying privacy requirements from regulation to runtime. Requirements Engineering.",
+      "url": "https://doi.org/10.1007/s00766-026-00469-6"
+    },
+    {
+      "referencia_apa": "Robol, M., Salnitri, M., Paja, E., & Giorgini, P. (2026). Consent under control with ProPrivacy: Business process compliance verification for GDPR-consent requirements. Information and Software Technology, 196, 108168.",
+      "url": "https://doi.org/10.1016/j.infsof.2026.108168"
+    },
+    {
+      "referencia_apa": "Park, J. K., Akter, M., Wisniewski, P., & Badillo-Urquiola, K. (2024). It's still complicated: From privacy-invasive parental control to teen-centric solutions for digital resilience. IEEE Security & Privacy.",
+      "url": "https://doi.org/10.1109/MSEC.2024.3417804"
+    }
+  ],
+  "tipo_lista": "criterios_pbd",
+  "nota_lista": "Lista base de verificación PbD-ReqGuide AA/PC construida a partir de los 7 criterios teóricos (PBD-01 a PBD-07) derivados de la RSL.",
+  "apartados": [
+    {
+      "codigo": "PBD-01",
+      "nombre": "Finalidad y minimización de datos",
+      "orden": 1,
+      "criterio_pbd": "PBD-01",
+      "eje_causal": "C1",
+      "nivel_riesgo": "alto",
+      "items": [
+        {
+          "codigo": "PBD-01.1",
+          "enunciado": "Cada dato personal recopilado está justificado por una función protectora explícita y documentado en un inventario de tratamientos con su finalidad acotada.",
+          "producto_esperado": "Matriz de inventario de datos y finalidad declarada por operación.",
+          "rol_responsable": "AR, DPO",
+          "criterio_pbd": "PBD-01",
+          "eje_causal": "C1",
+          "fuente_regulatoria": "ISO/IEC 29100; GDPR Art. 5.1.b-c",
+          "tipo_evidencia_esperada": "inventario_datos"
+        },
+        {
+          "codigo": "PBD-01.2",
+          "enunciado": "La verificación de edad o supervisión se limita al atributo mínimo necesario (p. ej. cumplimiento de umbral) sin exigir identidad completa ni almacenar biometría o fecha exacta de nacimiento innecesariamente.",
+          "producto_esperado": "Especificación de atributos mínimos y justificación técnica de no retención de identificadores.",
+          "rol_responsable": "AR, AS",
+          "criterio_pbd": "PBD-01",
+          "eje_causal": "C1",
+          "fuente_regulatoria": "ISO/IEC 29100; Hyeon et al. (2026)",
+          "tipo_evidencia_esperada": "inventario_datos"
+        }
+      ]
+    },
+    {
+      "codigo": "PBD-02",
+      "nombre": "Proporcionalidad y autonomía adolescente",
+      "orden": 2,
+      "criterio_pbd": "PBD-02",
+      "eje_causal": "C1",
+      "nivel_riesgo": "alto",
+      "items": [
+        {
+          "codigo": "PBD-02.1",
+          "enunciado": "Se evaluaron alternativas técnicas menos invasivas antes de implementar monitoreo continuo (ubicación, actividad escolar, finanzas o pantalla) y se documentó su proporcionalidad.",
+          "producto_esperado": "Acta de análisis de alternativas menos invasivas y justificación de proporcionalidad.",
+          "rol_responsable": "AR, GP",
+          "criterio_pbd": "PBD-02",
+          "eje_causal": "C1",
+          "fuente_regulatoria": "Park et al. (2024); Boele et al. (2026)",
+          "tipo_evidencia_esperada": "acta_interesados"
+        },
+        {
+          "codigo": "PBD-02.2",
+          "enunciado": "Los requisitos contemplan la participación informada, visibilidad de reglas de monitoreo y autonomía progresiva del menor según su rango etario.",
+          "producto_esperado": "Análisis de interesados (menor, tutor, proveedor) y reglas de autonomía por edad.",
+          "rol_responsable": "AR, UX",
+          "criterio_pbd": "PBD-02",
+          "eje_causal": "C1",
+          "fuente_regulatoria": "Park et al. (2024); Abdulla (2025)",
+          "tipo_evidencia_esperada": "acta_interesados"
+        }
+      ]
+    },
+    {
+      "codigo": "PBD-03",
+      "nombre": "Privacidad por defecto",
+      "orden": 3,
+      "criterio_pbd": "PBD-03",
+      "eje_causal": "C6",
+      "nivel_riesgo": "alto",
+      "items": [
+        {
+          "codigo": "PBD-03.1",
+          "enunciado": "La configuración inicial del sistema restringe la recopilación, telemetría, seguimiento y visibilidad de perfiles sin requerir ajustes manuales por parte del menor o tutor.",
+          "producto_esperado": "Especificación de valores por defecto restrictivos y checklist de configuración inicial.",
+          "rol_responsable": "AS, QA",
+          "criterio_pbd": "PBD-03",
+          "eje_causal": "C6",
+          "fuente_regulatoria": "GDPR Art. 25.2; Tunca (2024)",
+          "tipo_evidencia_esperada": "prueba_defecto"
+        },
+        {
+          "codigo": "PBD-03.2",
+          "enunciado": "Existen criterios de aceptación verificables que impiden activar seguimiento adicional o monetización por defecto bajo presión de métricas comerciales.",
+          "producto_esperado": "Casos de prueba de configuración por defecto y criterios de aceptación de privacidad.",
+          "rol_responsable": "QA, AR",
+          "criterio_pbd": "PBD-03",
+          "eje_causal": "C6",
+          "fuente_regulatoria": "GDPR Art. 25; OWASP A04",
+          "tipo_evidencia_esperada": "prueba_defecto"
+        }
+      ]
+    },
+    {
+      "codigo": "PBD-04",
+      "nombre": "Transparencia, retención y consentimiento verificable",
+      "orden": 4,
+      "criterio_pbd": "PBD-04",
+      "eje_causal": "C3",
+      "nivel_riesgo": "alto",
+      "items": [
+        {
+          "codigo": "PBD-04.1",
+          "enunciado": "Los flujos de consentimiento parental/adolescente, su revocación y los avisos legibles por edad están formalmente modelados y son verificables en ejecución.",
+          "producto_esperado": "Diagrama de flujo de consentimiento (p. ej. BPMN) y política legible por rango etario.",
+          "rol_responsable": "DPO, AR",
+          "criterio_pbd": "PBD-04",
+          "eje_causal": "C3",
+          "fuente_regulatoria": "GDPR Arts. 7 y 8; Robol et al. (2026)",
+          "tipo_evidencia_esperada": "flujo_consentimiento"
+        },
+        {
+          "codigo": "PBD-04.2",
+          "enunciado": "Cada categoría de datos tiene un plazo explícito de conservación y un mecanismo ejecutable de eliminación o anonimización al vencer dicho plazo.",
+          "producto_esperado": "Tabla de plazos de retención y especificación/prueba del mecanismo de borrado.",
+          "rol_responsable": "AS, DPO",
+          "criterio_pbd": "PBD-04",
+          "eje_causal": "C3",
+          "fuente_regulatoria": "Pantelelis & Kalloniatis (2026); GDPR Art. 5.1.e",
+          "tipo_evidencia_esperada": "flujo_consentimiento"
+        }
+      ]
+    },
+    {
+      "codigo": "PBD-05",
+      "nombre": "Control de dependencias, terceros y SDKs",
+      "orden": 5,
+      "criterio_pbd": "PBD-05",
+      "eje_causal": "C4",
+      "nivel_riesgo": "alto",
+      "items": [
+        {
+          "codigo": "PBD-05.1",
+          "enunciado": "Todos los SDKs, bibliotecas analíticas y proveedores externos están inventariados indicando receptores, datos transferidos y base de autorización.",
+          "producto_esperado": "Inventario completo de dependencias/SDKs y matriz de transferencias autorizadas.",
+          "rol_responsable": "AS, SEG",
+          "criterio_pbd": "PBD-05",
+          "eje_causal": "C4",
+          "fuente_regulatoria": "Feal et al. (2020); Robol et al. (2026)",
+          "tipo_evidencia_esperada": "inventario_sdk"
+        },
+        {
+          "codigo": "PBD-05.2",
+          "enunciado": "Los SDKs integrados han sido auditados respecto a telemetría oculta y existe restricción contractual o técnica contra usos secundarios o perfilado infantil.",
+          "producto_esperado": "Informe de auditoría de SDKs y verificación de permisos/tráfico saliente.",
+          "rol_responsable": "SEG, QA",
+          "criterio_pbd": "PBD-05",
+          "eje_causal": "C4",
+          "fuente_regulatoria": "Feal et al. (2020); Pantelelis & Kalloniatis (2026)",
+          "tipo_evidencia_esperada": "inventario_sdk"
+        }
+      ]
+    },
+    {
+      "codigo": "PBD-06",
+      "nombre": "Modelado de amenazas y evaluación crítica de PETs",
+      "orden": 6,
+      "criterio_pbd": "PBD-06",
+      "eje_causal": "C5",
+      "nivel_riesgo": "alto",
+      "items": [
+        {
+          "codigo": "PBD-06.1",
+          "enunciado": "Se ejecutó un modelado sistemático de amenazas de seguridad y privacidad (STRIDE y/o LINDDUN) antes de cerrar el diseño arquitectónico.",
+          "producto_esperado": "Informe de modelado de amenazas con mitigaciones trazadas a requisitos.",
+          "rol_responsable": "SEG, AS",
+          "criterio_pbd": "PBD-06",
+          "eje_causal": "C5",
+          "fuente_regulatoria": "OWASP A04; Ribeiro et al. (2026); Hyeon et al. (2026)",
+          "tipo_evidencia_esperada": "modelo_amenazas"
+        },
+        {
+          "codigo": "PBD-06.2",
+          "enunciado": "Cuando se emplean PETs o clasificadores de edad (ZKP, voz, estimación facial), se definieron requisitos medibles de precisión, sesgo cerca del umbral etario, recuperación y alternativas no invasivas.",
+          "producto_esperado": "Evaluación de PET/clasificador con métricas de error en umbral y plan de contingencia.",
+          "rol_responsable": "AS, QA",
+          "criterio_pbd": "PBD-06",
+          "eje_causal": "C5",
+          "fuente_regulatoria": "Khan et al. (2026); Klymenko et al. (2025)",
+          "tipo_evidencia_esperada": "modelo_amenazas"
+        }
+      ]
+    },
+    {
+      "codigo": "PBD-07",
+      "nombre": "Trazabilidad y aseguramiento continuo",
+      "orden": 7,
+      "criterio_pbd": "PBD-07",
+      "eje_causal": "C2",
+      "nivel_riesgo": "medio",
+      "items": [
+        {
+          "codigo": "PBD-07.1",
+          "enunciado": "Existe trazabilidad documentada entre cada obligación normativa/PbD, el requisito técnico, el componente arquitectónico, el caso de prueba y su evidencia verificada.",
+          "producto_esperado": "Matriz de trazabilidad obligación–requisito–arquitectura–prueba–evidencia.",
+          "rol_responsable": "AR, QA",
+          "criterio_pbd": "PBD-07",
+          "eje_causal": "C2",
+          "fuente_regulatoria": "Hariyanto et al. (2026); Spósito et al. (2025)",
+          "tipo_evidencia_esperada": "matriz_trazabilidad"
+        },
+        {
+          "codigo": "PBD-07.2",
+          "enunciado": "Se definió un ciclo de revisión periódica y disparadores de reevaluación ante cambios funcionales, normativos o actualizaciones de SDKs de terceros.",
+          "producto_esperado": "Registro de revisiones periódicas y bitácora auditable de cambios.",
+          "rol_responsable": "GP, DPO",
+          "criterio_pbd": "PBD-07",
+          "eje_causal": "C5",
+          "fuente_regulatoria": "Hariyanto et al. (2026); Negri-Ribalta et al. (2026)",
+          "tipo_evidencia_esperada": "matriz_trazabilidad"
+        }
+      ]
+    }
+  ],
+  "autor": "Jordy Viscaino"
+}

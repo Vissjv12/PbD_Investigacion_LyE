@@ -1,0 +1,104 @@
+{
+  "version_esquema": "1.0",
+  "familia": "ISO/IEC 29110",
+  "codigo": "29110-1-1",
+  "codigo_oficial": "ISO/IEC 29110-1-1:2024",
+  "titulo": "Systems and software engineering — Lifecycle profiles for very small entities (VSEs) — Part 1-1: Overview",
+  "titulo_resumido": "Visión general",
+  "grupo": "Visión general",
+  "tipo_documento": "IS",
+  "edicion": "2024",
+  "proposito": "Orientar a quienes necesitan entender la familia ISO/IEC 29110 y decidir qué documentos consultar (ISO/IEC, 2024a).",
+  "introduccion": "Esta parte presenta la serie desde la perspectiva de una entidad muy pequeña. Explica cómo se organizan los perfiles y permite ubicar los documentos que conviene consultar según el tipo de trabajo de la entidad (ISO/IEC, 2024a).\n\nSirve como punto de partida para elegir un perfil acorde al contexto del equipo y al alcance del proyecto antes de pasar a las especificaciones y guías de aplicación (ISO/IEC, 2024a).",
+  "audiencia": [
+    "Entidades muy pequeñas de software o sistemas",
+    "Clientes y evaluadores",
+    "Autores de perfiles y guías"
+  ],
+  "perfiles_relacionados": [
+    "Entrada",
+    "Básico",
+    "Intermedio",
+    "Avanzado"
+  ],
+  "contenido_principal": [
+    "Características de las entidades muy pequeñas.",
+    "Organización de perfiles y documentos.",
+    "Relación entre una especificación de perfil y la guía para aplicarlo."
+  ],
+  "normas_vinculadas": [
+    {
+      "codigo": "29110-1-2",
+      "relacion": "vocabulario común de la serie"
+    },
+    {
+      "codigo": "29110-2-1",
+      "relacion": "marco y taxonomía de perfiles"
+    },
+    {
+      "codigo": "29110-4-1",
+      "relacion": "especificación del Perfil Básico de software"
+    }
+  ],
+  "enlace_oficial": "https://www.iso.org/standard/85337.html",
+  "tipo_acceso": "gratuito",
+  "verificacion_enlace": {
+    "fecha": "2026-12-05",
+    "verificado_por": "Codex (consulta web pública en apoyo a Julio)"
+  },
+  "fuentes": [
+    {
+      "referencia_apa": "International Organization for Standardization & International Electrotechnical Commission. (2024a). Systems and software engineering — Lifecycle profiles for very small entities (VSEs) — Part 1-1: Overview (ISO/IEC 29110-1-1:2024). https://www.iso.org/standard/85337.html",
+      "url": "https://www.iso.org/standard/85337.html"
+    }
+  ],
+  "tipo_lista": "conoce_prepara",
+  "nota_lista": "Es un documento de visión general; por ello los ítems verifican que la organización conoce y prepara el contexto inicial y la selección del perfil. La ficha incluye cinco ítems académicos con evidencia esperada y rol sugerido (propuestas académicas para la lista de verificación).",
+  "apartados": [
+    {
+      "codigo": "CTX",
+      "nombre": "Contexto de la entidad",
+      "orden": 1,
+      "items": [
+        {
+          "codigo": "CTX.1",
+          "enunciado": "Se documentó qué unidad o equipo usará la serie y cuántas personas lo integran",
+          "producto_esperado": "Descripción de la unidad y del tamaño del equipo.",
+          "rol_responsable": "RE"
+        },
+        {
+          "codigo": "CTX.2",
+          "enunciado": "Se identificó si el trabajo de la unidad corresponde a software, sistemas o ambos",
+          "producto_esperado": "Descripción de los productos o proyectos de la unidad.",
+          "rol_responsable": "LT"
+        }
+      ]
+    },
+    {
+      "codigo": "ORI",
+      "nombre": "Orientación en la serie",
+      "orden": 2,
+      "items": [
+        {
+          "codigo": "ORI.1",
+          "enunciado": "Se registró el perfil que la entidad desea explorar y por qué encaja con su contexto",
+          "producto_esperado": "Registro de la elección del perfil con sus razones.",
+          "rol_responsable": "RE"
+        },
+        {
+          "codigo": "ORI.2",
+          "enunciado": "El equipo identificó la especificación y la guía que consultará para el perfil elegido",
+          "producto_esperado": "Lista de documentos con su código y utilidad para el equipo.",
+          "rol_responsable": "LT"
+        },
+        {
+          "codigo": "ORI.3",
+          "enunciado": "Se comunicó a las personas involucradas para qué se usará el perfil en el proyecto",
+          "producto_esperado": "Nota de arranque con el objetivo y las personas informadas.",
+          "rol_responsable": "GP"
+        }
+      ]
+    }
+  ],
+  "autor": "Julio"
+}

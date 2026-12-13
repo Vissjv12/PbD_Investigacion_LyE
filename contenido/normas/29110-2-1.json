@@ -1,0 +1,107 @@
+{
+  "version_esquema": "1.0",
+  "familia": "ISO/IEC 29110",
+  "codigo": "29110-2-1",
+  "codigo_oficial": "ISO/IEC 29110-2-1:2015 + Amd 1:2022",
+  "titulo": "Software engineering — Lifecycle profiles for very small entities (VSEs) — Part 2-1: Framework and taxonomy",
+  "titulo_resumido": "Marco y taxonomía de perfiles",
+  "grupo": "Perfiles",
+  "tipo_documento": "IS",
+  "edicion": "2015 con enmienda 1:2022",
+  "proposito": "Orientar la definición y revisión de perfiles de ciclo de vida para entidades muy pequeñas (ISO/IEC, 2015).",
+  "introduccion": "La Parte 2-1 explica cómo estructurar un perfil y qué información documentar para describir su uso, su conformidad y su evaluación. Es una referencia para quienes redactan o revisan perfiles de software y sistemas (ISO/IEC, 2015).\n\nLa Enmienda 1 de 2022 actualiza las referencias normativas e incorpora mejoras editoriales al marco y la taxonomía de perfiles (ISO/IEC, 2022).",
+  "audiencia": [
+    "Autores y revisores de perfiles",
+    "Autores de otras partes de la familia"
+  ],
+  "perfiles_relacionados": [
+    "Entrada",
+    "Básico",
+    "Intermedio",
+    "Avanzado"
+  ],
+  "contenido_principal": [
+    "Criterios para definir y aplicar perfiles.",
+    "Estructura común de un perfil.",
+    "Conformidad y evaluación."
+  ],
+  "normas_vinculadas": [
+    {
+      "codigo": "29110-1-1",
+      "relacion": "visión general de la serie"
+    },
+    {
+      "codigo": "29110-1-2",
+      "relacion": "vocabulario compartido"
+    },
+    {
+      "codigo": "29110-4-1",
+      "relacion": "ejemplo de especificación de perfil"
+    }
+  ],
+  "enlace_oficial": "https://www.iso.org/standard/62712.html",
+  "tipo_acceso": "pago",
+  "verificacion_enlace": {
+    "fecha": "2026-12-05",
+    "verificado_por": "Codex (consulta web pública en apoyo a Julio)"
+  },
+  "fuentes": [
+    {
+      "referencia_apa": "International Organization for Standardization & International Electrotechnical Commission. (2015). Software engineering — Lifecycle profiles for very small entities (VSEs) — Part 2-1: Framework and taxonomy (ISO/IEC 29110-2-1:2015). https://www.iso.org/standard/62712.html",
+      "url": "https://www.iso.org/standard/62712.html"
+    },
+    {
+      "referencia_apa": "International Organization for Standardization & International Electrotechnical Commission. (2022). Framework and taxonomy — Amendment 1: Update of references and editorial improvements (ISO/IEC 29110-2-1:2015/Amd 1:2022). https://www.iso.org/standard/82492.html",
+      "url": "https://www.iso.org/standard/82492.html"
+    }
+  ],
+  "tipo_lista": "conoce_prepara",
+  "nota_lista": "Es un documento de marco y taxonomía de perfiles; por ello los ítems verifican que la organización conoce y prepara la definición y revisión de un perfil conforme a esta parte. La ficha incluye cinco ítems académicos con evidencia esperada y rol sugerido (propuestas académicas para la lista de verificación).",
+  "apartados": [
+    {
+      "codigo": "DEF",
+      "nombre": "Definición del perfil",
+      "orden": 1,
+      "items": [
+        {
+          "codigo": "DEF.1",
+          "enunciado": "La documentación explica la necesidad que atiende el perfil y para quién está pensado",
+          "producto_esperado": "Descripción de la necesidad y de la audiencia del perfil.",
+          "rol_responsable": "AP"
+        },
+        {
+          "codigo": "DEF.2",
+          "enunciado": "Se delimitó el ámbito de aplicación del perfil para software o sistemas",
+          "producto_esperado": "Sección de alcance con el contexto y los límites de aplicación.",
+          "rol_responsable": "AP"
+        },
+        {
+          "codigo": "DEF.3",
+          "enunciado": "El perfil identifica los elementos del ciclo de vida que adopta y sus documentos de referencia",
+          "producto_esperado": "Inventario de elementos y fuentes con referencias.",
+          "rol_responsable": "AP"
+        }
+      ]
+    },
+    {
+      "codigo": "REV",
+      "nombre": "Conformidad y evaluación del perfil",
+      "orden": 2,
+      "items": [
+        {
+          "codigo": "REV.1",
+          "enunciado": "La documentación del perfil identifica qué condiciones se comprobarán para determinar conformidad",
+          "producto_esperado": "Criterios de conformidad identificados en la especificación del perfil.",
+          "rol_responsable": "RP"
+        },
+        {
+          "codigo": "REV.2",
+          "enunciado": "Se indicó cómo se evaluarán esas condiciones y qué evidencia se espera",
+          "producto_esperado": "Criterios de evaluación asociados con sus evidencias.",
+          "rol_responsable": "RP"
+        }
+      ]
+    }
+  ],
+  "autor": "Julio"
+}

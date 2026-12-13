@@ -1,0 +1,84 @@
+{
+  "version_esquema": "1.0",
+  "familia": "ISO/IEC 29110",
+  "codigo": "29110-1-1",
+  "codigo_oficial": "ISO/IEC 29110-1-1:2024",
+  "titulo": "Systems and software engineering — Lifecycle profiles for very small entities (VSEs) — Part 1-1: Overview",
+  "titulo_resumido": "Visión general",
+  "grupo": "Visión general",
+  "tipo_documento": "IS",
+  "edicion": "2024",
+  "proposito": "Orientar a quien empieza a explorar la serie ISO/IEC 29110 (ISO/IEC, 2024a).",
+  "introduccion": "Esta parte presenta el contexto de las entidades muy pequeñas y ayuda a ubicar los perfiles y documentos de la familia (ISO/IEC, 2024a).\n\nSirve como guía inicial para identificar el perfil adecuado antes de consultar las especificaciones y guías detalladas de la serie (ISO/IEC, 2024a).",
+  "audiencia": [
+    "Entidades muy pequeñas",
+    "Clientes y evaluadores"
+  ],
+  "perfiles_relacionados": [
+    "Básico"
+  ],
+  "contenido_principal": [
+    "Características de una VSE",
+    "Organización de la familia y sus perfiles"
+  ],
+  "normas_vinculadas": [
+    {
+      "codigo": "29110-4-1",
+      "relacion": "especificación del Perfil Básico de software"
+    }
+  ],
+  "enlace_oficial": "https://www.iso.org/standard/85337.html",
+  "tipo_acceso": "gratuito",
+  "verificacion_enlace": {
+    "fecha": "2026-11-30",
+    "verificado_por": "Julio [PENDIENTE: verificación manual en navegador; consulta directa HTTP 403]"
+  },
+  "fuentes": [
+    {
+      "referencia_apa": "International Organization for Standardization & International Electrotechnical Commission. (2024a). Systems and software engineering — Lifecycle profiles for very small entities (VSEs) — Part 1-1: Overview (ISO/IEC 29110-1-1:2024). https://www.iso.org/standard/85337.html",
+      "url": "https://www.iso.org/standard/85337.html"
+    }
+  ],
+  "tipo_lista": "conoce_prepara",
+  "nota_lista": "Ejemplo de desarrollo; los ítems verifican que la organización conoce y prepara el contexto inicial.",
+  "apartados": [
+    {
+      "codigo": "PRE",
+      "nombre": "Comprobaciones de ejemplo",
+      "orden": 1,
+      "items": [
+        {
+          "codigo": "PRE-1",
+          "enunciado": "Se identificó cuántas personas integran el equipo",
+          "producto_esperado": "Descripción del tamaño del equipo.",
+          "rol_responsable": "RE"
+        },
+        {
+          "codigo": "PRE-2",
+          "enunciado": "Se documentó qué tipo de trabajo realiza la entidad",
+          "producto_esperado": "Descripción de los productos o proyectos.",
+          "rol_responsable": "LT"
+        },
+        {
+          "codigo": "PRE-3",
+          "enunciado": "Se identificó un perfil adecuado para su contexto",
+          "producto_esperado": "Registro de selección del perfil.",
+          "rol_responsable": "RE"
+        },
+        {
+          "codigo": "PRE-4",
+          "enunciado": "Se dejó constancia de por qué se eligió ese perfil",
+          "producto_esperado": "Justificación de la elección del perfil.",
+          "rol_responsable": "GP"
+        },
+        {
+          "codigo": "PRE-5",
+          "enunciado": "El equipo identificó qué documentos consultar para aplicarlo",
+          "producto_esperado": "Lista de documentos de referencia.",
+          "rol_responsable": "LT"
+        }
+      ]
+    }
+  ],
+  "autor": "Julio"
+}

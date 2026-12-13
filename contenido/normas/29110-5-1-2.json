@@ -1,0 +1,573 @@
+{
+  "version_esquema": "1.0",
+  "familia": "ISO/IEC 29110",
+  "codigo": "29110-5-1-2",
+  "codigo_oficial": "ISO/IEC 29110-5-1-2:2025",
+  "titulo": "Systems and software engineering — Life cycle profiles for very small entities (VSEs) — Part 5-1-2: Software engineering guidelines for the generic Basic profile",
+  "titulo_resumido": "Guía del Perfil Básico",
+  "grupo": "Guías",
+  "tipo_documento": "IS",
+  "edicion": "2025 (1.ª edición)",
+  "proposito": "Dar a las VSE que desarrollan software lineamientos de gestión e ingeniería para aplicar el Perfil Básico que especifica la Parte 4-1, mediante un proceso de gestión del proyecto y uno de implementación de software (ISO/IEC, 2025d)",
+  "introduccion": "La Parte 5-1-2 es la guía de aplicación del Perfil Básico para software. Explica cómo una entidad muy pequeña que desarrolla un solo producto con un solo equipo de trabajo puede cumplir lo que la Parte 4-1 especifica, mediante dos procesos relacionados. El de gestión del proyecto (PM) convierte el acuerdo con el cliente en un plan, vigila el avance contra ese plan, atiende los cambios y cierra el proyecto con la aceptación del cliente. El de implementación del software (SI) lleva los requisitos hasta un producto ensamblado que se entrega. Cada proceso se divide en actividades; cada actividad trae su lista de tareas, los roles que las ejecutan y los productos de trabajo que reciben y entregan (ISO/IEC, 2025d).\n\nLas tareas combinan elementos de ISO/IEC/IEEE 12207 y de ISO/IEC/IEEE 15289, y la guía sirve para cualquier ciclo de vida: cascada, iterativo, incremental, evolutivo o ágil. Se dirige a entidades que no desarrollan software crítico para la seguridad y que parten de un acuerdo documentado, aprobado y con línea base. Esta primera edición, de 2025, reemplaza al informe técnico de 2011: reformula muchas tareas, agrega tareas condicionales para los productos opcionales que pida el cliente y suma cuatro anexos informativos con un proceso de soporte y tareas adicionales de pruebas, de accesibilidad y de seguridad (ISO/IEC, 2025d).",
+  "audiencia": [
+    "VSE que desarrollan software que no es crítico para la seguridad",
+    "Gestores de proyecto, líderes técnicos y equipos de trabajo",
+    "Clientes internos o externos del proyecto"
+  ],
+  "perfiles_relacionados": [
+    "Perfil Básico de software (ISO/IEC 29110-4-1)"
+  ],
+  "contenido_principal": [
+    "Condiciones para usar el perfil y visión general de sus dos procesos, que se apoyan en líneas base y en la trazabilidad de los productos de trabajo.",
+    "Gestión del proyecto: propósito, siete resultados (PM.O1–PM.O7) y cuatro actividades con 29 tareas (planificación, ejecución del plan, evaluación y control, y cierre).",
+    "Implementación del software: propósito, siete resultados (SI.O1–SI.O7) y seis actividades con 43 tareas (inicio, análisis de requisitos, diseño de la arquitectura y detallado, construcción, integración y pruebas, y ensamblaje del producto).",
+    "Descripción de los siete roles y de los productos de trabajo, con sus estados y su contenido, y herramientas de apoyo sugeridas.",
+    "Cuatro anexos informativos: proceso de soporte (A), tareas adicionales de pruebas (B), de accesibilidad (C) y de seguridad (D)."
+  ],
+  "normas_vinculadas": [
+    {
+      "codigo": "29110-4-1",
+      "relacion": "especificación del Perfil Básico que esta guía desarrolla"
+    },
+    {
+      "codigo": "29110-1-1",
+      "relacion": "visión general de la serie y de los perfiles"
+    },
+    {
+      "codigo": "29110-5-1-1",
+      "relacion": "guía del perfil de Entrada, el primero de la hoja de ruta de software"
+    },
+    {
+      "codigo": "29110-5-4",
+      "relacion": "guía de desarrollo ágil que se apoya en el Perfil Básico"
+    },
+    {
+      "codigo": "ISO/IEC/IEEE 12207",
+      "relacion": "de donde se toman elementos de las tareas"
+    },
+    {
+      "codigo": "ISO/IEC/IEEE 15289",
+      "relacion": "de donde se toman los productos de información"
+    }
+  ],
+  "enlace_oficial": "https://www.iso.org/standard/82669.html",
+  "tipo_acceso": "gratuito",
+  "verificacion_enlace": {
+    "fecha": "2026-12-08",
+    "verificado_por": "Andrés (consulta asistida con Claude)"
+  },
+  "fuentes": [
+    {
+      "referencia_apa": "ISO/IEC. (2025d). ISO/IEC 29110-5-1-2:2025. Systems and software engineering — Life cycle profiles for very small entities (VSEs) — Part 5-1-2: Software engineering guidelines for the generic Basic profile. International Organization for Standardization. https://www.iso.org/standard/82669.html",
+      "url": "https://www.iso.org/standard/82669.html"
+    }
+  ],
+  "tipo_lista": "tareas",
+  "nota_lista": "Es una guía de gestión e ingeniería; por eso los ítems se derivan de las tareas de cada actividad, uno por tarea. La lista completa las 72 tareas del cuerpo de la norma: 29 de gestión del proyecto, en las actividades GP.1 a GP.4 (PM.01 a PM.04 en la norma), y 43 de implementación del software, en las actividades IS.1 a IS.6 (SI.01 a SI.06). El código del ítem sigue la tarea de la norma: GP.2.3 es la tarea PM.02.03 e IS.5.4 es la tarea SI.05.04. Los anexos A a D son opcionales y no se incluyen. Los enunciados son paráfrasis propia y los roles usan las siglas de la guía del curso: GP, gestor del proyecto; LT, líder técnico; CL, cliente; AN, analista; DIS, diseñador; PR, programador; ET, equipo de trabajo. Las tareas condicionales de la norma (cambios, documentación de usuario y guía de operación) solo aplican cuando el proyecto las requiere; en ese caso se marca No aplica.",
+  "apartados": [
+    {
+      "codigo": "GP.1",
+      "nombre": "Planificación del proyecto",
+      "orden": 1,
+      "items": [
+        {
+          "codigo": "GP.1.1",
+          "enunciado": "Se revisó el acuerdo del proyecto y se definió el ciclo de desarrollo que se seguirá",
+          "producto_esperado": "Plan del proyecto [iniciado] con el ciclo de desarrollo",
+          "rol_responsable": "GP, LT"
+        },
+        {
+          "codigo": "GP.1.2",
+          "enunciado": "Se definieron con el cliente las instrucciones de entrega, con la lista de productos de trabajo que recibirá",
+          "producto_esperado": "Plan del proyecto [iniciado] con las instrucciones de entrega",
+          "rol_responsable": "GP, CL"
+        },
+        {
+          "codigo": "GP.1.3",
+          "enunciado": "Se identificaron las tareas para producir los productos de trabajo que se entregan, incluidas las verificaciones, validaciones y revisiones con el cliente y el equipo",
+          "producto_esperado": "Plan del proyecto [iniciado] con las tareas",
+          "rol_responsable": "GP, LT"
+        },
+        {
+          "codigo": "GP.1.4",
+          "enunciado": "Cada tarea del plan tiene una duración estimada",
+          "producto_esperado": "Plan del proyecto [iniciado] con la duración estimada",
+          "rol_responsable": "GP, LT"
+        },
+        {
+          "codigo": "GP.1.5",
+          "enunciado": "Los recursos del proyecto (personas, materiales, equipos, herramientas y normas) y el momento en que se necesitan constan en el plan",
+          "producto_esperado": "Plan del proyecto [iniciado] con los recursos",
+          "rol_responsable": "GP, LT"
+        },
+        {
+          "codigo": "GP.1.6",
+          "enunciado": "Se estableció la composición del equipo de trabajo, con roles y responsabilidades según los recursos disponibles",
+          "producto_esperado": "Plan del proyecto [iniciado] con la composición del equipo",
+          "rol_responsable": "GP, LT"
+        },
+        {
+          "codigo": "GP.1.7",
+          "enunciado": "Existe un calendario de las tareas, con fechas estimadas de inicio y fin que consideran recursos, secuencia y dependencias",
+          "producto_esperado": "Plan del proyecto [iniciado] con el calendario",
+          "rol_responsable": "GP, LT"
+        },
+        {
+          "codigo": "GP.1.8",
+          "enunciado": "Se calcularon y documentaron el esfuerzo y el costo estimados del proyecto",
+          "producto_esperado": "Plan del proyecto [iniciado] con esfuerzo y costo",
+          "rol_responsable": "GP"
+        },
+        {
+          "codigo": "GP.1.9",
+          "enunciado": "Se identificaron y documentaron los riesgos que pueden afectar al proyecto",
+          "producto_esperado": "Plan del proyecto [iniciado] con los riesgos",
+          "rol_responsable": "GP, LT"
+        },
+        {
+          "codigo": "GP.1.10",
+          "enunciado": "La estrategia de control de versiones, con las líneas base elegidas, está documentada en el plan",
+          "producto_esperado": "Plan del proyecto [iniciado] con la estrategia de control de versiones",
+          "rol_responsable": "GP, LT"
+        },
+        {
+          "codigo": "GP.1.11",
+          "enunciado": "El plan del proyecto integra todos los elementos documentados antes",
+          "producto_esperado": "Plan del proyecto [iniciado] completo",
+          "rol_responsable": "GP"
+        },
+        {
+          "codigo": "GP.1.12",
+          "enunciado": "El plan incluye la descripción del producto, el alcance, los objetivos y los entregables del acuerdo",
+          "producto_esperado": "Plan del proyecto con descripción, alcance, objetivos y entregables",
+          "rol_responsable": "GP, LT"
+        },
+        {
+          "codigo": "GP.1.13",
+          "enunciado": "El plan se validó (es factible y coherente) y se corrigió hasta que el gestor lo aprobó; el resultado consta en un registro",
+          "producto_esperado": "Plan del proyecto [validado]; registro de validación",
+          "rol_responsable": "GP, LT"
+        },
+        {
+          "codigo": "GP.1.14",
+          "enunciado": "El cliente revisó y firmó el plan, y sus elementos coinciden con el acuerdo",
+          "producto_esperado": "Plan del proyecto [aprobado]; registro de reunión",
+          "rol_responsable": "GP, CL"
+        },
+        {
+          "codigo": "GP.1.15",
+          "enunciado": "El repositorio del proyecto se estableció según la estrategia de control de versiones",
+          "producto_esperado": "Repositorio del proyecto [establecido]",
+          "rol_responsable": "GP, LT"
+        },
+        {
+          "codigo": "GP.1.16",
+          "enunciado": "El acuerdo aprobado y el plan están guardados en el repositorio como línea base",
+          "producto_esperado": "Repositorio del proyecto [actualizado]",
+          "rol_responsable": "GP"
+        }
+      ]
+    },
+    {
+      "codigo": "GP.2",
+      "nombre": "Ejecución del plan del proyecto",
+      "orden": 2,
+      "items": [
+        {
+          "codigo": "GP.2.1",
+          "enunciado": "El avance real se registra en el registro de estado del avance: tareas, resultados, recursos y esfuerzo, costo, tiempo y defectos",
+          "producto_esperado": "Registro de estado del avance [publicado]",
+          "rol_responsable": "GP, LT, ET"
+        },
+        {
+          "codigo": "GP.2.2",
+          "enunciado": "Las solicitudes de cambio se analizan y se evalúan por su impacto en costo, calendario y requisitos técnicos",
+          "producto_esperado": "Solicitud de cambio [evaluada]; registro de trazabilidad",
+          "rol_responsable": "GP, LT"
+        },
+        {
+          "codigo": "GP.2.3",
+          "enunciado": "Las solicitudes de cambio evaluadas se aprueban o se rechazan, y el plan se actualiza cuando corresponde",
+          "producto_esperado": "Solicitud de cambio [aprobada o rechazada]",
+          "rol_responsable": "GP, CL"
+        },
+        {
+          "codigo": "GP.2.4",
+          "enunciado": "Se hacen reuniones de revisión con el equipo para detectar problemas, revisar riesgos, registrar acuerdos y seguir los problemas hasta cerrarlos",
+          "producto_esperado": "Registro de reunión [publicado]; registro de correcciones",
+          "rol_responsable": "GP, LT, ET"
+        },
+        {
+          "codigo": "GP.2.5",
+          "enunciado": "Se hacen reuniones con el cliente; los acuerdos se registran y se siguen hasta cerrarlos, y el plan se actualiza si cambia lo acordado",
+          "producto_esperado": "Registro de reunión [publicado]; plan del proyecto [actualizado]",
+          "rol_responsable": "GP, CL, LT, ET"
+        },
+        {
+          "codigo": "GP.2.6",
+          "enunciado": "Los productos de la gestión del proyecto se agregan al repositorio y este tiene un respaldo",
+          "producto_esperado": "Respaldo del repositorio [establecido]",
+          "rol_responsable": "LT"
+        },
+        {
+          "codigo": "GP.2.7",
+          "enunciado": "Se verificó que el repositorio puede recuperarse a partir de su respaldo",
+          "producto_esperado": "Repositorio del proyecto [recuperado]",
+          "rol_responsable": "GP, LT"
+        }
+      ]
+    },
+    {
+      "codigo": "GP.3",
+      "nombre": "Evaluación y control del proyecto",
+      "orden": 3,
+      "items": [
+        {
+          "codigo": "GP.3.1",
+          "enunciado": "El avance real se compara con el plan: tareas, resultados, recursos, costo, tiempo y riesgos",
+          "producto_esperado": "Registro de estado del avance [evaluado]",
+          "rol_responsable": "GP, LT, ET"
+        },
+        {
+          "codigo": "GP.3.2",
+          "enunciado": "Se establecen acciones para corregir las desviaciones, los problemas y los riesgos, y se siguen hasta cerrarlas",
+          "producto_esperado": "Registro de correcciones",
+          "rol_responsable": "GP, LT, ET"
+        },
+        {
+          "codigo": "GP.3.3",
+          "enunciado": "Los cambios necesarios a los requisitos o al plan se documentan en una solicitud de cambio y se les da seguimiento",
+          "producto_esperado": "Solicitud de cambio [iniciada]",
+          "rol_responsable": "GP, LT, ET"
+        },
+        {
+          "codigo": "GP.3.4",
+          "enunciado": "El cliente aprobó los cambios a los requisitos o al plan del proyecto",
+          "producto_esperado": "Solicitud de cambio [aprobada]; registro de reunión [aprobado]",
+          "rol_responsable": "CL, GP"
+        }
+      ]
+    },
+    {
+      "codigo": "GP.4",
+      "nombre": "Cierre del proyecto",
+      "orden": 4,
+      "items": [
+        {
+          "codigo": "GP.4.1",
+          "enunciado": "El cliente firmó el registro de aceptación del producto entregado según las instrucciones de entrega",
+          "producto_esperado": "Registro de aceptación [aprobado]; producto de software [con línea base]",
+          "rol_responsable": "GP, CL"
+        },
+        {
+          "codigo": "GP.4.2",
+          "enunciado": "El registro de aceptación está guardado en el repositorio del proyecto",
+          "producto_esperado": "Repositorio del proyecto [actualizado]",
+          "rol_responsable": "GP"
+        }
+      ]
+    },
+    {
+      "codigo": "IS.1",
+      "nombre": "Inicio de la implementación del software",
+      "orden": 5,
+      "items": [
+        {
+          "codigo": "IS.1.1",
+          "enunciado": "El plan vigente se revisó con el equipo de trabajo y este se comprometió con él",
+          "producto_esperado": "Plan del proyecto [aprobado]; acta de la revisión",
+          "rol_responsable": "GP, LT, ET"
+        },
+        {
+          "codigo": "IS.1.2",
+          "enunciado": "Se preparó el entorno de implementación",
+          "producto_esperado": "Entorno de implementación [establecido]",
+          "rol_responsable": "LT, ET"
+        }
+      ]
+    },
+    {
+      "codigo": "IS.2",
+      "nombre": "Análisis de los requisitos del software",
+      "orden": 6,
+      "items": [
+        {
+          "codigo": "IS.2.1",
+          "enunciado": "Las tareas de análisis se asignaron a los integrantes según su rol y el plan aprobado",
+          "producto_esperado": "Plan del proyecto [aprobado] con tareas asignadas",
+          "rol_responsable": "LT, ET"
+        },
+        {
+          "codigo": "IS.2.2",
+          "enunciado": "La especificación de requisitos se documentó a partir del acuerdo: se analizaron alcance y factibilidad y se consultaron fuentes para los requisitos nuevos o faltantes",
+          "producto_esperado": "Especificación de requisitos [iniciada]",
+          "rol_responsable": "AN, CL"
+        },
+        {
+          "codigo": "IS.2.3",
+          "enunciado": "Existe un registro de trazabilidad entre los requisitos del acuerdo y los de la especificación",
+          "producto_esperado": "Registro de trazabilidad [iniciado]",
+          "rol_responsable": "AN"
+        },
+        {
+          "codigo": "IS.2.4",
+          "enunciado": "La especificación se verificó (correcta, comprobable, completa, sin ambigüedades ni contradicciones y coherente con la descripción del producto) y se corrigió hasta que el analista la aprobó",
+          "producto_esperado": "Especificación de requisitos [aprobada]; registro de verificación",
+          "rol_responsable": "AN, LT"
+        },
+        {
+          "codigo": "IS.2.5",
+          "enunciado": "El cliente validó y aprobó la especificación: satisface sus necesidades, incluida la usabilidad de la interfaz, y el resultado consta en un registro",
+          "producto_esperado": "Especificación de requisitos [validada]; registro de validación",
+          "rol_responsable": "CL, AN"
+        },
+        {
+          "codigo": "IS.2.6",
+          "enunciado": "Se documentó una versión preliminar de la documentación de usuario, si las instrucciones de entrega la incluyen",
+          "producto_esperado": "Documentación de usuario [iniciada]",
+          "rol_responsable": "AN"
+        },
+        {
+          "codigo": "IS.2.7",
+          "enunciado": "La documentación de usuario preliminar se verificó contra la especificación y se aprobó, si las instrucciones de entrega la incluyen",
+          "producto_esperado": "Documentación de usuario [verificada]; registro de verificación",
+          "rol_responsable": "AN, LT"
+        },
+        {
+          "codigo": "IS.2.8",
+          "enunciado": "La especificación, el registro de trazabilidad y la documentación de usuario se agregaron a la línea base de especificación del producto",
+          "producto_esperado": "Producto de software con línea base de especificación",
+          "rol_responsable": "LT"
+        }
+      ]
+    },
+    {
+      "codigo": "IS.3",
+      "nombre": "Diseño de la arquitectura y detallado del software",
+      "orden": 7,
+      "items": [
+        {
+          "codigo": "IS.3.1",
+          "enunciado": "Las tareas de análisis y diseño se asignaron a los integrantes según su rol y el plan aprobado",
+          "producto_esperado": "Plan del proyecto [aprobado] con tareas asignadas",
+          "rol_responsable": "LT, AN, DIS"
+        },
+        {
+          "codigo": "IS.3.2",
+          "enunciado": "El analista y el diseñador revisaron la especificación para comprobar que es correcta, completa y sin ambigüedades ni contradicciones",
+          "producto_esperado": "Especificación de requisitos [con línea base]; registro de trazabilidad",
+          "rol_responsable": "AN, DIS"
+        },
+        {
+          "codigo": "IS.3.3",
+          "enunciado": "El diseño del software documenta la arquitectura, los componentes y sus interfaces internas y externas, con el detalle necesario para construirlos",
+          "producto_esperado": "Diseño del software [iniciado]",
+          "rol_responsable": "DIS, AN"
+        },
+        {
+          "codigo": "IS.3.4",
+          "enunciado": "El registro de trazabilidad relaciona los requisitos con los elementos del diseño",
+          "producto_esperado": "Registro de trazabilidad [actualizado]",
+          "rol_responsable": "AN"
+        },
+        {
+          "codigo": "IS.3.5",
+          "enunciado": "El diseño se verificó (correcto, factible y coherente con la especificación, con trazabilidad adecuada) y se corrigió hasta que el diseñador lo aprobó",
+          "producto_esperado": "Diseño del software [aprobado]; registro de verificación",
+          "rol_responsable": "DIS, AN"
+        },
+        {
+          "codigo": "IS.3.6",
+          "enunciado": "Se desarrollaron los casos y procedimientos de prueba de integración, a partir de la especificación y del diseño",
+          "producto_esperado": "Casos y procedimientos de prueba [iniciados]",
+          "rol_responsable": "DIS"
+        },
+        {
+          "codigo": "IS.3.7",
+          "enunciado": "Los casos y procedimientos de prueba se agregaron al registro de trazabilidad",
+          "producto_esperado": "Registro de trazabilidad [actualizado]",
+          "rol_responsable": "DIS"
+        },
+        {
+          "codigo": "IS.3.8",
+          "enunciado": "Los casos y procedimientos de prueba se verificaron contra la especificación y el diseño y se corrigieron hasta que el analista los aprobó",
+          "producto_esperado": "Casos y procedimientos de prueba [aprobados]; registro de verificación",
+          "rol_responsable": "DIS, AN"
+        },
+        {
+          "codigo": "IS.3.9",
+          "enunciado": "El diseño, el registro de trazabilidad y los casos de prueba están en el repositorio del proyecto",
+          "producto_esperado": "Repositorio del proyecto [actualizado]",
+          "rol_responsable": "LT"
+        }
+      ]
+    },
+    {
+      "codigo": "IS.4",
+      "nombre": "Construcción del software",
+      "orden": 8,
+      "items": [
+        {
+          "codigo": "IS.4.1",
+          "enunciado": "Las tareas de construcción se asignaron a los integrantes según su rol y el plan aprobado",
+          "producto_esperado": "Plan del proyecto [aprobado] con tareas asignadas",
+          "rol_responsable": "LT, PR"
+        },
+        {
+          "codigo": "IS.4.2",
+          "enunciado": "El programador y el diseñador revisaron el diseño para comprobar que está completo y sin ambigüedades",
+          "producto_esperado": "Diseño del software [aprobado]",
+          "rol_responsable": "PR, DIS"
+        },
+        {
+          "codigo": "IS.4.3",
+          "enunciado": "Los componentes de software se desarrollaron a partir de la parte detallada del diseño",
+          "producto_esperado": "Componentes de software [iniciados]",
+          "rol_responsable": "PR"
+        },
+        {
+          "codigo": "IS.4.4",
+          "enunciado": "Se desarrollaron los casos de prueba unitaria para verificar que los componentes implementan el diseño detallado",
+          "producto_esperado": "Casos y procedimientos de prueba unitaria [iniciados]",
+          "rol_responsable": "PR"
+        },
+        {
+          "codigo": "IS.4.5",
+          "enunciado": "Se ejecutaron las pruebas unitarias y se corrigieron los defectos que detectaron",
+          "producto_esperado": "Componentes de software [verificados]",
+          "rol_responsable": "PR"
+        },
+        {
+          "codigo": "IS.4.6",
+          "enunciado": "El registro de trazabilidad incluye los componentes, los casos de prueba y los resultados de las pruebas unitarias",
+          "producto_esperado": "Registro de trazabilidad [actualizado]",
+          "rol_responsable": "PR"
+        },
+        {
+          "codigo": "IS.4.7",
+          "enunciado": "Los componentes y el registro de trazabilidad se agregaron a la línea base del producto en el repositorio",
+          "producto_esperado": "Componentes de software [con línea base]; repositorio [actualizado]",
+          "rol_responsable": "LT"
+        }
+      ]
+    },
+    {
+      "codigo": "IS.5",
+      "nombre": "Integración y pruebas del software",
+      "orden": 9,
+      "items": [
+        {
+          "codigo": "IS.5.1",
+          "enunciado": "Las tareas de integración y pruebas se asignaron a los integrantes según su rol y el plan aprobado",
+          "producto_esperado": "Plan del proyecto [aprobado] con tareas asignadas",
+          "rol_responsable": "LT, PR"
+        },
+        {
+          "codigo": "IS.5.2",
+          "enunciado": "El programador revisó los casos y procedimientos de prueba de integración y preparó o actualizó el entorno de pruebas",
+          "producto_esperado": "Casos y procedimientos de prueba [verificados]; entorno de implementación",
+          "rol_responsable": "PR"
+        },
+        {
+          "codigo": "IS.5.3",
+          "enunciado": "El software se integró a partir de los componentes verificados",
+          "producto_esperado": "Software [implementado]",
+          "rol_responsable": "PR, DIS"
+        },
+        {
+          "codigo": "IS.5.4",
+          "enunciado": "Se ejecutaron las pruebas de integración y sus resultados constan en el informe de pruebas",
+          "producto_esperado": "Software [verificado]; informe de pruebas [iniciado]",
+          "rol_responsable": "PR, CL"
+        },
+        {
+          "codigo": "IS.5.5",
+          "enunciado": "Los defectos detectados se corrigieron y las pruebas se repitieron hasta resolverlos",
+          "producto_esperado": "Informe de pruebas [publicado]",
+          "rol_responsable": "PR"
+        },
+        {
+          "codigo": "IS.5.6",
+          "enunciado": "El registro de trazabilidad se actualizó con los casos y los resultados de las pruebas de integración",
+          "producto_esperado": "Registro de trazabilidad [actualizado]",
+          "rol_responsable": "PR"
+        },
+        {
+          "codigo": "IS.5.7",
+          "enunciado": "Se documentó la guía de operación del producto, si las instrucciones de entrega la incluyen",
+          "producto_esperado": "Guía de operación del producto [iniciada]",
+          "rol_responsable": "PR"
+        },
+        {
+          "codigo": "IS.5.8",
+          "enunciado": "La guía de operación, si existe, se verificó contra el software, se comprobó que el usuario previsto puede realizar las tareas con ella y se aprobó",
+          "producto_esperado": "Guía de operación del producto [verificada]; registro de verificación",
+          "rol_responsable": "PR, DIS"
+        },
+        {
+          "codigo": "IS.5.9",
+          "enunciado": "Se elaboró la documentación de usuario del software, si las instrucciones de entrega la incluyen",
+          "producto_esperado": "Documentación de usuario [iniciada]",
+          "rol_responsable": "AN"
+        },
+        {
+          "codigo": "IS.5.10",
+          "enunciado": "La documentación de usuario se verificó contra el software y el cliente la aprobó",
+          "producto_esperado": "Documentación de usuario [verificada]; registro de verificación",
+          "rol_responsable": "AN, CL"
+        },
+        {
+          "codigo": "IS.5.11",
+          "enunciado": "Los casos de prueba, el software, el registro de trazabilidad, el informe de pruebas, la guía de operación y la documentación de usuario se incorporaron a la línea base del producto",
+          "producto_esperado": "Productos de trabajo de software con línea base; repositorio [actualizado]",
+          "rol_responsable": "LT"
+        }
+      ]
+    },
+    {
+      "codigo": "IS.6",
+      "nombre": "Ensamblaje del producto de software",
+      "orden": 10,
+      "items": [
+        {
+          "codigo": "IS.6.1",
+          "enunciado": "Las tareas de ensamblaje se asignaron a los integrantes según su rol y el plan aprobado",
+          "producto_esperado": "Plan del proyecto [aprobado] con tareas asignadas",
+          "rol_responsable": "LT, ET"
+        },
+        {
+          "codigo": "IS.6.2",
+          "enunciado": "Se documentó la documentación de mantenimiento a partir del producto de software con línea base",
+          "producto_esperado": "Documentación de mantenimiento [iniciada]",
+          "rol_responsable": "DIS"
+        },
+        {
+          "codigo": "IS.6.3",
+          "enunciado": "La documentación de mantenimiento se verificó contra el producto, se comprobó que el usuario previsto puede usarla y el líder técnico la aprobó",
+          "producto_esperado": "Documentación de mantenimiento [verificada]; registro de verificación",
+          "rol_responsable": "DIS, LT"
+        },
+        {
+          "codigo": "IS.6.4",
+          "enunciado": "La documentación de mantenimiento se agregó a la línea base del producto",
+          "producto_esperado": "Producto de software [verificado]",
+          "rol_responsable": "LT"
+        },
+        {
+          "codigo": "IS.6.5",
+          "enunciado": "Se identificó la versión final de todos los productos de trabajo que se guardan en la línea base del producto",
+          "producto_esperado": "Producto de software [con línea base]; repositorio [actualizado]",
+          "rol_responsable": "LT"
+        },
+        {
+          "codigo": "IS.6.6",
+          "enunciado": "Los productos de trabajo se ensamblaron según las instrucciones de entrega para entregarlos al gestor del proyecto",
+          "producto_esperado": "Producto de software [con línea base] ensamblado",
+          "rol_responsable": "LT, GP"
+        }
+      ]
+    }
+  ],
+  "autor": "Andrés"
+}

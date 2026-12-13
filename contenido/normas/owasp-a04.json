@@ -1,0 +1,136 @@
+{
+  "version_esquema": "2.0",
+  "familia": "PbD-ReqGuide AA/PC",
+  "codigo": "owasp-a04",
+  "codigo_oficial": "OWASP Top 10:2021 — A04: Insecure Design",
+  "titulo": "OWASP Top 10:2021 — A04 Insecure Design",
+  "titulo_resumido": "OWASP A04: Diseño inseguro",
+  "grupo": "Marcos técnicos",
+  "tipo_documento": "Marco",
+  "edicion": "2021",
+  "causas_relacionadas": ["C1", "C5", "C6"],
+  "aplicabilidad_aapc": ["AA", "PC", "Mixto"],
+  "proposito": "Prevenir fallas estructurales de diseño y ausencia de controles de privacidad/seguridad desde la ingeniería de requisitos mediante modelado de amenazas, patrones seguros y criterios de aceptación verificables.",
+  "introduccion": "La categoría A04:2021 Insecure Design de OWASP distingue entre un defecto de implementación (corregible con un parche de código) y una falla de diseño (ausencia o insuficiencia de controles desde la concepción del sistema). En aplicaciones dirigidas a menores (AA/PC), omitir restricciones de privacidad durante la especificación de requisitos (C1) conduce a arquitecturas intrínsecamente invasivas que difícilmente se corrigen en fases tardías.\n\nEsta ficha traduce las prácticas de OWASP A04 en comprobaciones concretas de modelado de amenazas (STRIDE/LINDDUN), casos de abuso, límites de exposición y pruebas tempranas de diseño (PBD-03, PBD-06 y PBD-07).",
+  "audiencia": [
+    "Arquitectos de software y líderes técnicos",
+    "Ingenieros de requisitos y responsables de seguridad",
+    "Equipos de QA y revisión de diseño"
+  ],
+  "perfiles_relacionados": ["Age Assurance (AA)", "Parental Control (PC)", "Sistema Mixto AA/PC"],
+  "contenido_principal": [
+    "Ciclo de desarrollo seguro con evaluación temprana de diseño y requisitos de privacidad.",
+    "Modelado de amenazas para flujos críticos (autenticación, verificación de edad, telemetría y SDKs).",
+    "Especificación de casos de abuso (misuse/abuse cases) y límites de confianza por rol.",
+    "Pruebas unitarias y de integración orientadas a validar controles de diseño y configuración por defecto."
+  ],
+  "glosario": [
+    {
+      "termino": "Insecure Design",
+      "definicion_tecnica": "Ausencia de controles de seguridad o privacidad desde el modelo de requisitos y arquitectura que no puede resolverse solo mediante saneamiento en código.",
+      "definicion_legal": "Incumplimiento estructural de protección de datos desde el diseño (GDPR Art. 25.1)."
+    },
+    {
+      "termino": "Modelado de amenazas (STRIDE / LINDDUN)",
+      "definicion_tecnica": "Análisis sistemático de amenazas de seguridad (STRIDE) y privacidad (LINDDUN: vinculabilidad, identificabilidad, divulgación, no conciencia).",
+      "definicion_legal": "Insumo técnico para la evaluación de impacto relativa a la protección de datos (DPIA)."
+    }
+  ],
+  "normas_vinculadas": [
+    {
+      "codigo": "pbd-aapc-base",
+      "relacion": "respalda directamente PBD-03 (privacidad por defecto) y PBD-06 (modelado de amenazas y PETs)"
+    },
+    {
+      "codigo": "iso-29100",
+      "relacion": "provee los principios de privacidad sobre los que se evalúan las amenazas LINDDUN"
+    }
+  ],
+  "enlace_oficial": "https://owasp.org/Top10/A04_2021-Insecure_Design/",
+  "tipo_acceso": "gratuito",
+  "verificacion_enlace": {
+    "fecha": "2026-12-12",
+    "verificado_por": "Equipo de investigación PbD-ReqGuide AA/PC"
+  },
+  "fuentes": [
+    {
+      "referencia_apa": "OWASP Foundation. (2021). A04:2021 – Insecure Design. OWASP Top 10:2021. https://owasp.org/Top10/A04_2021-Insecure_Design/",
+      "url": "https://owasp.org/Top10/A04_2021-Insecure_Design/"
+    }
+  ],
+  "tipo_lista": "criterios_pbd",
+  "nota_lista": "Lista de verificación enfocada a prevenir diseño inseguro e invasivo en aplicaciones AA/PC.",
+  "apartados": [
+    {
+      "codigo": "A04-THR",
+      "nombre": "Modelado de amenazas y casos de abuso",
+      "orden": 1,
+      "criterio_pbd": "PBD-06",
+      "eje_causal": "C5",
+      "nivel_riesgo": "alto",
+      "items": [
+        {
+          "codigo": "A04-THR.1",
+          "enunciado": "Se realizó modelado de amenazas (STRIDE/LINDDUN) sobre los flujos de verificación de edad, monitoreo parental y almacenamiento de evidencias/datos.",
+          "producto_esperado": "Documento de modelado de amenazas con severidad y mitigación.",
+          "rol_responsable": "SEG, AS",
+          "criterio_pbd": "PBD-06",
+          "eje_causal": "C5",
+          "fuente_regulatoria": "OWASP A04:2021",
+          "tipo_evidencia_esperada": "modelo_amenazas"
+        },
+        {
+          "codigo": "A04-THR.2",
+          "enunciado": "Se documentaron casos de abuso (suplantación de edad, acceso parental indebido, fuga por SDK) como requisitos negativos verificables.",
+          "producto_esperado": "Catálogo de abuse cases y criterios de aceptación negativos.",
+          "rol_responsable": "AR, SEG",
+          "criterio_pbd": "PBD-06",
+          "eje_causal": "C5",
+          "fuente_regulatoria": "OWASP A04:2021",
+          "tipo_evidencia_esperada": "modelo_amenazas"
+        }
+      ]
+    },
+    {
+      "codigo": "A04-DEF",
+      "nombre": "Controles de diseño seguro y límites de exposición",
+      "orden": 2,
+      "criterio_pbd": "PBD-03",
+      "eje_causal": "C1",
+      "nivel_riesgo": "alto",
+      "items": [
+        {
+          "codigo": "A04-DEF.1",
+          "enunciado": "La arquitectura segrega roles, proyectos y datos sensibles aplicando mínimo privilegio y validación estricta en el servidor.",
+          "producto_esperado": "Matriz de autorización por rol/proyecto y pruebas de control de acceso.",
+          "rol_responsable": "AS, QA",
+          "criterio_pbd": "PBD-03",
+          "eje_causal": "C1",
+          "fuente_regulatoria": "OWASP A04:2021",
+          "tipo_evidencia_esperada": "prueba_defecto"
+        },
+        {
+          "codigo": "A04-DEF.2",
+          "enunciado": "Las cargas de archivos, APIs de autenticación y flujos críticos cuentan con límites de consumo, validación de tipo real y manejo seguro de errores.",
+          "producto_esperado": "Pruebas de límites de carga, validación MIME y rate limiting.",
+          "rol_responsable": "AS, QA",
+          "criterio_pbd": "PBD-06",
+          "eje_causal": "C5",
+          "fuente_regulatoria": "OWASP A04:2021",
+          "tipo_evidencia_esperada": "prueba_defecto"
+        },
+        {
+          "codigo": "A04-DEF.3",
+          "enunciado": "Cada control arquitectónico de privacidad está vinculado a pruebas automatizadas que se ejecutan ante cambios de código o dependencias.",
+          "producto_esperado": "Suite de pruebas de regresión de seguridad/privacidad y reporte de CI.",
+          "rol_responsable": "QA, SEG",
+          "criterio_pbd": "PBD-07",
+          "eje_causal": "C5",
+          "fuente_regulatoria": "OWASP A04:2021",
+          "tipo_evidencia_esperada": "matriz_trazabilidad"
+        }
+      ]
+    }
+  ],
+  "autor": "Jordy Viscaino"
+}

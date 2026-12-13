@@ -1,0 +1,102 @@
+{
+  "version_esquema": "1.0",
+  "familia": "ISO/IEC 29110",
+  "codigo": "29110-5-6-1",
+  "codigo_oficial": "ISO/IEC TR 29110-5-6-1:2015",
+  "titulo": "Systems and software engineering — Lifecycle profiles for Very Small Entities (VSEs) — Part 5-6-1: Systems engineering — Management and engineering guide: Generic profile group: Entry profile",
+  "titulo_resumido": "Ingeniería de sistemas: Entrada",
+  "grupo": "Guías",
+  "tipo_documento": "TR",
+  "edicion": "2015",
+  "proposito": "Orientar la aplicación del perfil Entrada en una VSE (ISO/IEC, 2015).",
+  "introduccion": "La Parte 5-6-1 aborda el Perfil de Entrada en ingeniería de sistemas para entidades muy pequeñas. Permite organizar un proyecto inicial con responsabilidades y productos de trabajo identificados. Su objeto es el sistema, que puede combinar componentes físicos y software (ISO/IEC, 2015).",
+  "audiencia": [
+    "VSE",
+    "Gestores",
+    "Responsables técnicos"
+  ],
+  "perfiles_relacionados": [
+    "Entrada"
+  ],
+  "contenido_principal": [
+    "Gestión del proyecto.",
+    "definición y realización de sistemas."
+  ],
+  "normas_vinculadas": [
+    {
+      "codigo": "29110-4-6",
+      "relacion": "perfil de ingeniería de sistemas"
+    },
+    {
+      "codigo": "29110-5-1-2",
+      "relacion": "referencia de software"
+    }
+  ],
+  "enlace_oficial": "https://www.iso.org/standard/66342.html",
+  "tipo_acceso": "gratuito",
+  "verificacion_enlace": {
+    "fecha": "2026-12-07",
+    "verificado_por": "Ricardo (consulta asistida del catálogo)"
+  },
+  "fuentes": [
+    {
+      "referencia_apa": "ISO/IEC. (2015). ISO/IEC TR 29110-5-6-1:2015. Ingeniería de sistemas: Entrada [Informe técnico]. International Organization for Standardization. https://www.iso.org/standard/66342.html",
+      "url": "https://www.iso.org/standard/66342.html"
+    }
+  ],
+  "tipo_lista": "tareas",
+  "nota_lista": "Propongo comprobaciones académicas a partir del alcance público. Son tareas de revisión, no transcripción ni numeración normativa. Los códigos son locales y deben contrastarse con el texto autorizado durante revisión cruzada; esta lista no acredita cobertura exhaustiva de tareas.",
+  "apartados": [
+    {
+      "codigo": "PM",
+      "nombre": "Gestión",
+      "orden": 1,
+      "items": [
+        {
+          "codigo": "R-5-6-1-1",
+          "enunciado": "Se acuerda el objetivo del proyecto",
+          "producto_esperado": "Acuerdo inicial",
+          "rol_responsable": "GP, CL"
+        },
+        {
+          "codigo": "R-5-6-1-2",
+          "enunciado": "Se identifican tareas y responsables",
+          "producto_esperado": "Plan del proyecto",
+          "rol_responsable": "GP"
+        },
+        {
+          "codigo": "R-5-6-1-3",
+          "enunciado": "Se revisa el avance",
+          "producto_esperado": "Registro de seguimiento",
+          "rol_responsable": "GP"
+        }
+      ]
+    },
+    {
+      "codigo": "SR",
+      "nombre": "Ingeniería y adquisición",
+      "orden": 2,
+      "items": [
+        {
+          "codigo": "R-5-6-1-4",
+          "enunciado": "Se registran necesidades del adquirente",
+          "producto_esperado": "Necesidades documentadas",
+          "rol_responsable": "AN, CL"
+        },
+        {
+          "codigo": "R-5-6-1-5",
+          "enunciado": "Se identifican componentes del sistema",
+          "producto_esperado": "Descripción del sistema",
+          "rol_responsable": "LT"
+        },
+        {
+          "codigo": "R-5-6-1-6",
+          "enunciado": "Se registra revisión de la entrega",
+          "producto_esperado": "Acta de revisión",
+          "rol_responsable": "LT, CL"
+        }
+      ]
+    }
+  ],
+  "autor": "Ricardo"
+}
